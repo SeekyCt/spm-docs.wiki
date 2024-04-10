@@ -97,19 +97,19 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 453  | Unknown | |
 | 454  | Unknown | |
 | 455  | Unknown | |
-| 501  | Unknown | |
+| 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
 | 503  | Unknown | |
 | 504  | Unknown | |
 | 505  | Unknown | |
 | 506  | Unknown | |
 | 507  | Unknown | |
-| 508  | Unknown | |
+| 508  | Mirror Hall barrier broken | |
 | 509  | Unknown | |
 | 510  | Unknown | |
 | 511  | Unknown | |
 | 512  | Unknown | |
-| 513  | Unknown | |
+| 513  | Flipside 3rd Floor crack broken | |
 | 514  | Unknown | |
 | 515  | Unknown | |
 | 516  | Unknown | |
@@ -211,10 +211,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 737  | Unknown | |
 | 738  | Unknown | |
 | 801  | Unknown | |
-| 802  | Unknown | |
-| 803  | Unknown | |
-| 804  | Unknown | |
-| 805  | Unknown | |
+| 802  | Unknown, Francis door related | |
+| 803  | Unknown, Francis door related | |
+| 804  | Unknown, Francis door related | |
+| 805  | Unknown, Francis door related | |
 | 806  | Unknown | |
 | 807  | Unknown | |
 | 808  | Unknown | |
