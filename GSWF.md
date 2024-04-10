@@ -14,7 +14,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 6    | Merluvlee tutorial text seen | |
 | 7    | Unknown | |
 | 8    | Unknown | |
-| 9    | "First time here?" text from Howzit (Flipside 2nd Floor) | |
+| 9    | "First time here?" text from Howzit | |
 | 10   | Unknown | |
 | 11   | Unknown | |
 | 12   | Unknown | |
