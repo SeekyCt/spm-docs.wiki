@@ -100,7 +100,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
 | 503  | HP Plus Chest Flipside B2 | |
-| 504  | Unknown | |
+| 504  | Flopside B2 Yellow Block | |
 | 505  | Unknown | |
 | 506  | Unknown | |
 | 507  | Unknown | |
