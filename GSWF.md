@@ -29,8 +29,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 21   | Unknown | |
 | 23   | Unknown | |
 | 24   | Unknown | |
-| 25-56 | Unknown - Merluvlee related | evt_shop_johoya_init |
-| 58-89 | Unknown - Merluvlee related | evt_shop_johoya_init |
+| 25-56 | Unknown - Garson related | evt_shop_johoya_init |
+| 58-89 | Unknown - Garson related | evt_shop_johoya_init |
+| 91-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
+| 124-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
 | 255  | Unknown | |
 | 384  | Unknown | |
 | 385  | Unknown | |
