@@ -206,8 +206,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 731  | Unknown | |
 | 732  | Unknown | |
 | 733  | Unknown | |
-| 734  | Unknown | |
-| 735  | Unknown | |
+| 734  | Killing the 2-1 Squiglets & Squig | |
+| 735  | 2-1 Key Chest | |
 | 737  | Unknown | |
 | 738  | Unknown | |
 | 801  | Unknown | |
