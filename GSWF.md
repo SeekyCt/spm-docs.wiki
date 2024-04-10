@@ -102,7 +102,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 503  | HP Plus Chest Flipside B2 | |
 | 504  | Flopside B2 Yellow Block | |
 | 505  | Blue Switch produced from Yellow Block Flopside B2 | |
-| 506  | Unknown | |
+| 506  | Power Plus Chest Flopside B2 | |
 | 507  | Unknown | |
 | 508  | Mirror Hall barrier broken | |
 | 509  | Unknown | |
