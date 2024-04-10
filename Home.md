@@ -8,5 +8,3 @@ Welcome to the spm-docs wiki!
 - [[GSW]]
 - [[GSWF]]
 - [[GW]]
-- [[LSW]]
-- [[LSWF]]
