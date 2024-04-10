@@ -7,11 +7,11 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 
 | GSWF | Description | Evidence |
 |------|-------------|----------|
-| 2    | Unknown | |
+| 2    | Save block tutorial text seen | |
 | 3    | Unknown | |
 | 4    | Unknown | |
 | 5    | Unknown | |
-| 6    | Unknown | |
+| 6    | Merluvlee tutorial text seen | |
 | 7    | Unknown | |
 | 8    | Unknown | |
 | 9    | Unknown | |
@@ -19,11 +19,11 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 11   | Unknown | |
 | 12   | Unknown | |
 | 13   | Unknown | |
-| 14   | Unknown | |
+| 14   | Flamm tutorial text seen | |
 | 15   | Unknown | |
 | 16   | Unknown | |
-| 17   | Unknown | |
-| 18   | Unknown | |
+| 17   | Hoodin tutorail text seen | |
+| 18   | Boodin tutorial text seen| |
 | 19   | Unknown | |
 | 20   | Unknown | |
 | 21   | Unknown | |
@@ -39,9 +39,9 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 256-383 | Unknown - jukebox related | evt_shop_get_otoya_bgm |
 | 384  | Unknown | |
 | 385  | Unknown | |
-| 386  | Unknown | |
+| 386  | 3D tutorial text seen | |
 | 387  | Unknown | |
-| 389  | Unknown | |
+| 389  | Wracktail defeated, copy 1 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 392  | Unknown | |
 | 393  | Unknown | |
 | 394  | Unknown | |
@@ -49,16 +49,16 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 396  | Unknown | |
 | 397  | Unknown | |
 | 398  | Unknown | |
-| 399  | Unknown | |
-| 401  | Unknown | |
-| 402  | Unknown | |
-| 403  | Unknown | |
+| 399  | Return pipe tutorial text seen | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 401  | Squirps active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 402  | Luvbi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 404  | Unknown | |
 | 405  | Unknown | |
 | 406  | Unknown | |
 | 407  | Unknown | |
 | 408  | Unknown | |
-| 409  | Unknown | |
+| 409  | Wracktail defeated, copy 2 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 410  | Unknown | |
 | 411  | Unknown | |
 | 412  | Unknown | |
@@ -69,7 +69,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 417  | Unknown | |
 | 418  | Unknown | |
 | 419  | Unknown | |
-| 420  | Unknown | |
+| 420  | Low HP tutorial text seen | |
 | 421  | Unknown | |
 | 422  | Unknown | |
 | 423-430 | Unknown | (Forgotten) |
@@ -257,7 +257,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1002 | Unknown | |
 | 1003 | Unknown | |
 | 1004 | Unknown | |
-| 1005 | Unknown | |
+| 1005 | Stone tablet collected | |
 | 1006 | Unknown | |
 | 1007 | Unknown | |
 | 1008 | Unknown | |
@@ -265,7 +265,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1010 | Unknown | |
 | 1011 | Unknown | |
 | 1012 | Unknown | |
-| 1013 | Unknown | |
+| 1013 | Stone tablet spawn triggered | |
 | 1014 | Unknown | |
 | 1015 | Unknown | |
 | 1016 | Unknown | |
