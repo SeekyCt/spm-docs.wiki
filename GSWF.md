@@ -127,10 +127,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 528  | Unknown | |
 | 529  | Unknown | |
 | 530  | Unknown | |
-| 531  | Unknown | |
+| 531  | Welderberg's Explanation | |
 | 532  | Unknown | |
 | 533  | Unknown | |
-| 534  | Unknown | |
+| 534  | Blue Pipe (mac_12 <-> mac_02) | |
 | 535  | Unknown | |
 | 536  | Unknown | |
 | 537  | Unknown | |
