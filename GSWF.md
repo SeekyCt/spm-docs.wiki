@@ -152,7 +152,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 580  | Unknown | |
 | 581  | Unknown | |
 | 582  | Unknown | |
-| 583  | Cooking Disc B Chest | |
+| 583  | Cooking Disk B Chest | |
 | 584  | Unknown | |
 | 601  | Unknown | |
 | 602  | Unknown | |
