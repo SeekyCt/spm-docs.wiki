@@ -133,7 +133,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 534  | Blue Pipe (mac_12 <-> mac_02) | |
 | 535  | Blue Pipe (mac_15 <-> mac_12) | |
 | 536  | Unknown | |
-| 537  | Unknown | |
+| 537  | Golden Card Chest | |
 | 538-544 | Unknown - Flipside tattle related | (Forgotten) |
 | 545-548 | Unknown - Flipside tattle related | (Forgotten) |
 | 549-563 | Unknown - Flipside tattle related | (Forgotten) |
@@ -152,7 +152,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 580  | Unknown | |
 | 581  | Unknown | |
 | 582  | Unknown | |
-| 583  | Unknown | |
+| 583  | Cooking Disc B Chest | |
 | 584  | Unknown | |
 | 601  | Unknown | |
 | 602  | Unknown | |
