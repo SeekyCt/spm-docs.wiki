@@ -109,7 +109,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 510  | Unknown | |
 | 511  | Unknown | |
 | 512  | Unknown | |
-| 513  | Flipside 3rd Floor crack broken | |
+| 513  | Flipside 1st Floor crack broken | |
 | 514  | Unknown | |
 | 515  | Unknown | |
 | 516  | Unknown | |
