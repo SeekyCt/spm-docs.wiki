@@ -94,8 +94,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 450  | Unknown | |
 | 451  | Unknown | |
 | 452  | Unknown | |
-| 453  | Unknown | |
-| 454  | Unknown | |
+| 453  | Flipside Pit Pipe Text | |
+| 454  | Flopside Pit Pipe Text | |
 | 455  | Unknown | |
 | 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
