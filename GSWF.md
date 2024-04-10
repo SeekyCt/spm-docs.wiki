@@ -22,7 +22,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 14   | Flamm tutorial text seen | |
 | 15   | Unknown | |
 | 16   | Unknown | |
-| 17   | Hoodin tutorail text seen | |
+| 17   | Hoodin tutorial text seen | |
 | 18   | Boodin tutorial text seen| |
 | 19   | Unknown | |
 | 20   | Unknown | |
@@ -37,19 +37,19 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
 | 255  | Unknown - jukebox related | evt_shop_get_otoya_bgm |
 | 256-383 | Unknown - jukebox related | evt_shop_get_otoya_bgm |
-| 384  | Unknown | |
-| 385  | Unknown | |
+| 384  | Whacka appears on screen | |
+| 385  | Responding "Far away, probably." to Norite, 5-1 | |
 | 386  | 3D tutorial text seen | |
 | 387  | Unknown | |
 | 389  | Wracktail defeated, copy 1 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
-| 392  | Unknown | |
+| 392  | Mushroom text seen | |
 | 393  | Unknown | |
-| 394  | Unknown | |
-| 395  | Unknown | |
-| 396  | Unknown | |
-| 397  | Unknown | |
-| 398  | Unknown | |
-| 399  | Return pipe tutorial text seen | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 394  | Fast Flower text seen | |
+| 395  | Slow Flower text seen | |
+| 396  | Happy Flower text seen | |
+| 397  | Zombie Shroom OR Ghoul Shroom text seen | |
+| 398  | Pal Pills text seen | |
+| 399  | Caught Card text seen | |
 | 401  | Squirps active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 402  | Luvbi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
@@ -99,10 +99,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 455  | Unknown | |
 | 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
-| 503  | HP Plus Chest Flipside B2 | |
+| 503  | HP Plus Chest, Flipside B2 | |
 | 504  | Flopside B2 Yellow Block | |
-| 505  | Blue Switch produced from Yellow Block Flopside B2 | |
-| 506  | Power Plus Chest Flopside B2 | |
+| 505  | Blue Switch produced from Yellow Block, Flopside B2 | |
+| 506  | Power Plus Chest, Flopside B2 | |
 | 507  | Unknown | |
 | 508  | Mirror Hall barrier broken | |
 | 509  | Unknown | |
@@ -110,11 +110,11 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 511  | Unknown | |
 | 512  | Unknown | |
 | 513  | Flipside 1st Floor crack broken | |
-| 514  | Unknown | |
-| 515  | Unknown | |
+| 514  | Flipside 1st Floor rift fleeped | |
+| 515  | Blue switch hit to unlock Mirror Hall path | |
 | 516  | Unknown | |
 | 517  | Unknown | |
-| 518  | Unknown | |
+| 518  | Flopside Pit barrier unlocked | |
 | 519  | Unknown | |
 | 520  | Unknown | |
 | 521  | Unknown | |
@@ -172,8 +172,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 616  | Unknown | |
 | 617  | Unknown | |
 | 618  | Unknown | |
-| 619  | Unknown | |
-| 620  | Unknown | |
+| 619  | Ladder block next to floating door hit, 1-2 | |
+| 620  | Ladder block leading to clouds hit, 1-2 | |
 | 701  | Unknown | |
 | 702  | Unknown | |
 | 703  | Unknown | |
@@ -256,25 +256,22 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1001 | Unknown | |
 | 1002 | Unknown | |
 | 1003 | Unknown | |
-| 1004 | Unknown | |
-| 1005 | Stone tablet collected | |
-| 1006 | Unknown | |
-| 1007 | Unknown | |
+| 1004 | Water Tablet collected | |
+| 1005 | Stone Tablet collected | |
+| 1006 | Fire Tablet collected | |
+| 1007 | Hitting the blue switch to reveal platforms to the Fire Tablet room | |
 | 1008 | Unknown | |
-| 1009 | Unknown | |
-| 1010 | Unknown | |
-| 1011 | Unknown | |
-| 1012 | Unknown | |
-| 1013 | Stone tablet spawn triggered | |
-| 1014 | Unknown | |
-| 1015 | Unknown | |
-| 1016 | Unknown | |
+| 1009-1012 | Brick Blocks covering a blue switch, 5-2 | |
+| 1013 | Stone Tablet spawn triggered | |
+| 1014 | Fleeping a rift to reveal a blue switch, 5-2 | |
+| 1015 | Hitting the blue switch to reveal platforms to a TV, 5-2 | |
+| 1016 | Revealing the Fire Tablet | |
 | 1017 | Unknown | |
 | 1018 | Unknown | |
 | 1019 | Unknown | |
-| 1020 | Unknown | |
+| 1020 | Talking to Hornfels during 5-3 | |
 | 1021 | Unknown | |
-| 1022 | Unknown | |
+| 1022 | Talking to Monzo during 5-3 | |
 | 1023 | Unknown | |
 | 1024 | Unknown | |
 | 1025 | Unknown | |
@@ -282,30 +279,30 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1027 | Unknown | |
 | 1028 | Unknown | |
 | 1029 | Unknown | |
-| 1030 | Unknown | |
+| 1030 | Floro Cragnien Scanner cutscene seen | |
 | 1031 | Unknown | |
 | 1032 | Unknown | |
 | 1033 | Unknown | |
 | 1034 | Unknown | |
-| 1035 | Unknown | |
-| 1036 | Unknown | |
-| 1037 | Unknown | |
-| 1038 | Unknown | |
-| 1039 | Unknown | |
-| 1040 | Unknown | |
-| 1041 | Unknown | |
+| 1035 | Cooking Disk G chest, 5-1 | |
+| 1036 | Moon Cleft card, 5-1 | |
+| 1037 | Primordial Fruit, 5-2 | |
+| 1038 | Mighty Tonic, 5-2 | |
+| 1039 | Spania card, 5-3 | |
+| 1040 | POW Block, 5-4 | |
+| 1041 | Floro Cragnien card, 5-4 | |
 | 1042 | Unknown | |
 | 1043 | Unknown | |
-| 1044 | Unknown | |
-| 1045 | Unknown | |
-| 1046 | Unknown | |
+| 1044 | Killing the 5-1 Shlorps | |
+| 1045 | Bowser (2) chest, 5-1 | |
+| 1046 | Ladder block hit, 5-3 | |
 | 1047 | Unknown | |
-| 1048 | Unknown | |
+| 1048 | Yellow Block blocking the way to the rightmost minecart room | |
 | 1049 | Unknown | |
 | 1050 | Unknown | |
 | 1051 | Unknown | |
 | 1052 | Unknown | |
-| 1053 | Unknown | |
+| 1053 | Ultra Shroom Shake, 5-2 | |
 | 1101 | Unknown | |
 | 1102 | Unknown | |
 | 1103 | Unknown | |
