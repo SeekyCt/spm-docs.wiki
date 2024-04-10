@@ -1,0 +1,44 @@
+# GSW - Global Saved Work
+
+GSW are global integers which persist between game reloads. GSW 0 is 32-bit, and all others are 8-bit. They can be accessed directly by evt scripts, or by code through the swByteGet/swByteSet functions. GSW 0-2047 exist.
+
+## Descriptions 
+Values thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Anyone is free to document valuesthey discover, preferrably with some evidence (description of an observation, or a link to code).
+
+| GSW | Description| Evidence |
+|-----|------------|----------|
+| 0   | Unknown | |
+| 1   | Unknown | |
+| 2   | Unknown | |
+| 21  | Unknown | |
+| 22  | Unknown | |
+| 23  | Unknown | |
+| 24  | Unknown | |
+| 151 | Unknown | |
+| 201 | Unknown | |
+| 202 | Unknown | |
+| 203 | Unknown | |
+| 204 | Unknown | |
+| 205 | Unknown | |
+| 206 | Unknown | |
+| 207 | Unknown | |
+| 208 | Unknown | |
+| 209 | Unknown | |
+| 210 | Unknown | |
+| 211 | Unknown | |
+| 212 | Unknown | |
+| 213 | Unknown | |
+| 214 | Unknown | |
+| 215 | Unknown | |
+| 216 | Unknown | |
+| 217 | Unknown | |
+| 251 | Unknown | |
+| 252 | Unknown | |
+| 351 | Unknown | |
+| 352 | Unknown | |
+| 353 | Unknown | |
+| 354 | Unknown | |
+| 501 | Unknown | |
+| 502 | Unknown | |
+| 503 | Unknown | |
+| 504 | Unknown | |
