@@ -15,6 +15,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 23  | Unknown | |
 | 24  | Unknown | |
 | 151 | Unknown | |
+| 153-182 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 201 | Unknown | |
 | 202 | Unknown | |
 | 203 | Unknown | |
@@ -32,13 +33,20 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 215 | Unknown | |
 | 216 | Unknown | |
 | 217 | Unknown | |
+| 218-247 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 251 | Unknown | |
 | 252 | Unknown | |
+| 253-282 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 301-330 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 351 | Unknown | |
 | 352 | Unknown | |
 | 353 | Unknown | |
 | 354 | Unknown | |
+| 358-387 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 401-430 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 451-480 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 501 | Unknown | |
 | 502 | Unknown | |
 | 503 | Unknown | |
 | 504 | Unknown | |
+| 505-534 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
