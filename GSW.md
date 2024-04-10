@@ -12,7 +12,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 2   | Unknown | |
 | 21  | Unknown | |
 | 22  | Unknown | |
-| 23  | Unknown | |
+| 23  | Character seleceted (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 24  | Number of times entering Shadoo's room | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
 | 151 | Unknown | |
