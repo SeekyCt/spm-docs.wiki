@@ -14,7 +14,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 6    | Merluvlee tutorial text seen | |
 | 7    | Unknown | |
 | 8    | Unknown | |
-| 9    | Unknown | |
+| 9    | "First time here?" text from Howzit (Flipside 2nd Floor) | |
 | 10   | Unknown | |
 | 11   | Unknown | |
 | 12   | Unknown | |
@@ -56,8 +56,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 404  | Unknown | |
 | 405  | Unknown | |
 | 406  | Unknown | |
-| 407  | Unknown | |
-| 408  | Unknown | |
+| 407  | Shop Explanation | |
+| 408  | "First time here?" text from Notso | |
 | 409  | Wracktail defeated, copy 2 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 410  | Unknown | |
 | 411  | Unknown | |
