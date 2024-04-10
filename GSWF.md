@@ -165,7 +165,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 609  | Unknown | |
 | 610  | Unknown | |
 | 611  | Unknown | |
-| 612  | Unknown | |
+| 612  | 1-1 Shroom Shake Chest | |
 | 613  | Unknown | |
 | 614  | Unknown | |
 | 615  | Unknown | |
@@ -206,8 +206,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 731  | Unknown | |
 | 732  | Unknown | |
 | 733  | Unknown | |
-| 734  | Unknown | |
-| 735  | Unknown | |
+| 734  | Unknown | Killing the 2-1 Squiglets & Squigs |
+| 735  | Unknown | Opening the Chest |
 | 737  | Unknown | |
 | 738  | Unknown | |
 | 801  | Unknown | |
