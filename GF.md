@@ -1,6 +1,9 @@
 # GF - Global Flags
 
-This page consists of a list of known GF used by the game. Flags 0-91 exist, though the ones thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Anyone is free to document flags they discover, preferrably with some evidence (observational or code).
+GF are global flags which don't persist between game reloads. They can be accessed directly by evt scripts, or by code through the EvtWork struct.
+
+## Descriptions 
+Flags thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Anyone is free to document flags they discover, preferrably with some evidence (description of an observation, or a link to code).
 
 | GF | Description| Evidence |
 |----|------------|----------|
