@@ -128,10 +128,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 529  | Unknown | |
 | 530  | Unknown | |
 | 531  | Welderberg's Explanation | |
-| 532  | Blue Pipe (mac_15 <-> mac_12) | |
+| 532  | Unknown | |
 | 533  | Blue Pipe (mac_05 <-> mac_02) | |
 | 534  | Blue Pipe (mac_12 <-> mac_02) | |
-| 535  | Unknown | |
+| 535  | Blue Pipe (mac_15 <-> mac_12) | |
 | 536  | Unknown | |
 | 537  | Unknown | |
 | 538-544 | Unknown - Flipside tattle related | (Forgotten) |
