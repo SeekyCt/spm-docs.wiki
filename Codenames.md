@@ -6,10 +6,19 @@ This is a list of internal names for things in the game.
 
 | Codename | Meaning |
 |----------|---------|
+| Dearu    | Merlon / Nolrem (sometimes Ura Dearu) |
+| Dimen / Dmen | Dimentio |
+| Dodontas / Dodontus / Dodon / Ddtas | O'Chunks |
+| Dossun   | Thwomp
+| in_      | "Item Name" |
 | Jigen    | Bleck - "Darkness" in Japanese(?) |
 | Johoya   | Bartender, Carson/Garson |
-| Ura      | Flopside - "Rear" in Japanese |
+| Kinoko   | Mushroom |
+| Manera   | Mimi |
+| Nasta    | Nastasia |
 | Otoya    | Jukebox in the bar |
+| Teresa   | Boo |
+| Ura      | Flopside - "Rear" in Japanese |
 
 ## Areas
 
