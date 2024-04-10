@@ -3,7 +3,7 @@
 GSWF are global flags which persist between game reloads. They can be accessed directly by evt scripts, or by code through the swGet/swSet/swClear functions. GSWF 0-8191 exist.
 
 ## Descriptions 
-Values thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Anyone is free to document values they discover, preferrably with some evidence (description of an observation, or a link to code).
+Values thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Values used as arrays can be grouped as `x-y` (inclusive) in the first column. Anyone is free to document values they discover, preferrably with some evidence (description of an observation, or a link to code).
 
 | GSWF | Description | Evidence |
 |------|-------------|----------|
@@ -33,7 +33,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 58-89 | Unknown - Garson related | evt_shop_johoya_init |
 | 91-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
 | 124-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
-| 255  | Unknown | |
+| 157-188 | Unknown - somewhere in evt_shop | (Forgotten) |
+| 190-237 | Treasure map treasures found | evt_treasuremap_collect |
+| 255  | Unknown - jukebox related | evt_shop_get_otoya_bgm |
+| 256-383 | Unknown - jukebox related | evt_shop_get_otoya_bgm |
 | 384  | Unknown | |
 | 385  | Unknown | |
 | 386  | Unknown | |
@@ -69,6 +72,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 420  | Unknown | |
 | 421  | Unknown | |
 | 422  | Unknown | |
+| 423-430 | Unknown | (Forgotten) |
 | 431  | Unknown | |
 | 433  | Unknown | |
 | 434  | Unknown | |
@@ -130,6 +134,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 535  | Unknown | |
 | 536  | Unknown | |
 | 537  | Unknown | |
+| 538-544 | Unknown - Flipside tattle related | (Forgotten) |
+| 545-548 | Unknown - Flipside tattle related | (Forgotten) |
+| 549-563 | Unknown - Flipside tattle related | (Forgotten) |
+| 564-568 | Unknown - Flipside tattle related | (Forgotten) |
 | 569  | Unknown | |
 | 570  | Unknown | |
 | 571  | Unknown | |
@@ -382,6 +390,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1280 | Unknown | |
 | 1281 | Unknown | |
 | 1282 | Unknown | |
+| 1283-1284 | Unknown - an1_06 related | (Forgotten) 
 | 1285 | Unknown | |
 | 1286 | Unknown | |
 | 1287 | Unknown | |
