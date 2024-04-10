@@ -7,15 +7,16 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 
 | GSW | Description| Evidence |
 |-----|------------|----------|
-| 0   | Unknown | |
-| 1   | Unknown | |
+| 0   | Story sequence position | [Documentation](https://docs.google.com/document/d/1gxALlevkiz-i18lJG700VJF4_NzesA30X1hj0atk1vg/) |
+| 1   | Pit of 100 Trials Floor, 0-99 Flipside and 100-199 Flopside | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 2   | Unknown | |
 | 21  | Unknown | |
 | 22  | Unknown | |
 | 23  | Unknown | |
-| 24  | Unknown | |
+| 24  | Number of times entering Shadoo's room | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
+| 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
 | 151 | Unknown | |
-| 153-182 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 153-182 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 201 | Unknown | |
 | 202 | Unknown | |
 | 203 | Unknown | |
@@ -33,20 +34,20 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 215 | Unknown | |
 | 216 | Unknown | |
 | 217 | Unknown | |
-| 218-247 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 218-247 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 251 | Unknown | |
 | 252 | Unknown | |
-| 253-282 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 301-330 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 253-282 | Coin tracking | [swdrv.c]https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 301-330 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 351 | Unknown | |
 | 352 | Unknown | |
 | 353 | Unknown | |
 | 354 | Unknown | |
-| 358-387 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 401-430 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 451-480 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 358-387 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 401-430 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 451-480 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 501 | Unknown | |
 | 502 | Unknown | |
 | 503 | Unknown | |
 | 504 | Unknown | |
-| 505-534 | Coin tracking | [Decomp](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
+| 505-534 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
