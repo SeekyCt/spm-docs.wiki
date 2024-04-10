@@ -99,7 +99,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 455  | Unknown | |
 | 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
-| 503  | Unknown | |
+| 503  | HP Plus Chest Flipside B2 | |
 | 504  | Unknown | |
 | 505  | Unknown | |
 | 506  | Unknown | |
@@ -128,8 +128,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 529  | Unknown | |
 | 530  | Unknown | |
 | 531  | Welderberg's Explanation | |
-| 532  | Unknown | |
-| 533  | Unknown | |
+| 532  | Blue Pipe (mac_15 <-> mac_12) | |
+| 533  | Blue Pipe (mac_05 <-> mac_02) | |
 | 534  | Blue Pipe (mac_12 <-> mac_02) | |
 | 535  | Unknown | |
 | 536  | Unknown | |
