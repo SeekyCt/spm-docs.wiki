@@ -74,24 +74,24 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 422  | Unknown | |
 | 423-430 | Unknown | (Forgotten) |
 | 431  | Unknown | |
-| 433  | Unknown | |
-| 434  | Unknown | |
-| 435  | Unknown | |
-| 436  | Unknown | |
-| 437  | Unknown | |
-| 438  | Unknown | |
-| 439  | Unknown | |
-| 440  | Unknown | |
-| 441  | Unknown | |
-| 442  | Unknown | |
-| 443  | Unknown | |
-| 444  | Unknown | |
-| 445  | Unknown | |
-| 446  | Unknown | |
-| 447  | Unknown | |
-| 448  | Unknown | |
-| 449  | Unknown | |
-| 450  | Unknown | |
+| 433  | Tippi card, Flipside Pit Floor 10 | |
+| 434  | Thoreau card, Flipside Pit Floor 20 | |
+| 435  | Boomer card, Flipside Pit Floor 30 | |
+| 436  | Slim card, Flipside Pit Floor 40 | |
+| 437  | Thudley card, Flipside Pit Floor 50 | |
+| 438  | Carrie card, Flipside Pit Floor 60 | |
+| 439  | Fleep card, Flipside Pit Floor 70 | |
+| 440  | Cudge card, Flipside Pit Floor 80 | |
+| 441  | Dottie card, Flipside Pit Floor 90 | |
+| 442  | Dashell card, Flopside Pit Floor 10 | |
+| 443  | Goombario card, Flopside Pit Floor 20 | |
+| 444  | Kooper card, Flopside Pit Floor 30 | |
+| 445  | Bombette card, Flopside Pit Floor 40 | |
+| 446  | Parakarry card, Flopside Pit Floor 50 | |
+| 447  | Bow card, Flopside Pit Floor 60 | |
+| 448  | Watt card, Flopside Pit Floor 70 | |
+| 449  | Sushie card, Flopside Pit Floor 80 | |
+| 450  | Lakilester card, Flopside Pit Floor 90 | |
 | 451  | Unknown | |
 | 452  | Unknown | |
 | 453  | Flipside Pit Pipe Text | |
@@ -120,8 +120,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 521  | Unknown | |
 | 522  | Unknown | |
 | 523  | Unknown | |
-| 524  | Unknown | |
-| 525  | Unknown | |
+| 524  | Piccolo card, Flopside B1 Outskirts | |
+| 525  | Barry card, Flopside B2 | |
 | 526  | Unknown | |
 | 527  | Unknown | |
 | 528  | Unknown | |
@@ -243,7 +243,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 902  | Unknown | |
 | 903  | Unknown | |
 | 904  | Unknown | |
-| 905  | Unknown | |
+| 905  | Piccolo card in an unused 4-4 map (sp4_09) | |
 | 906  | Unknown | |
 | 907  | Unknown | |
 | 908  | Unknown | |
@@ -267,7 +267,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1015 | Hitting the blue switch to reveal platforms to a TV, 5-2 | |
 | 1016 | Revealing the Fire Tablet | |
 | 1017 | Unknown | |
-| 1018 | Unknown | |
+| 1018 | Blowing up a rock to reveal a door in an unused 5-2 map (gn3_02) | |
 | 1019 | Unknown | |
 | 1020 | Talking to Hornfels during 5-3 | |
 | 1021 | Unknown | |
@@ -296,7 +296,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1044 | Killing the 5-1 Shlorps | |
 | 1045 | Bowser (2) chest, 5-1 | |
 | 1046 | Ladder block hit, 5-3 | |
-| 1047 | Unknown | |
+| 1047 | Blowing up a rock to reveal a door, 5-3 | |
 | 1048 | Yellow Block blocking the way to the rightmost minecart room | |
 | 1049 | Unknown | |
 | 1050 | Unknown | |
