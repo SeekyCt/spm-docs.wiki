@@ -374,27 +374,19 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1291 | Entering the room full of coins for the first time, 7-2 | |
 | 1301 | Unknown | |
 | 1302 | Unknown | |
-| 1303 | Unknown | |
-| 1304 | Unknown | |
-| 1305 | Unknown | |
-| 1306 | Unknown | |
-| 1307 | Unknown | |
-| 1308 | Unknown | |
-| 1309 | Unknown | |
-| 1310 | Unknown | |
-| 1311 | Unknown | |
-| 1312 | Unknown | |
+| 1303 | Long Last Shake chest, 8-1 | |
+| 1304 | Ultra Shroom Shake chest, 8-2 | |
+| 1305 | Shooting Star chest, 8-4 | |
+| 1306 | Super Shroom Shake chest, 8-4 | |
+| 1307 | Ultra Shroom Shake chest, 8-4 | |
+| 1308 | Thunder Rage in room with 4 pipes, 8-2 | |
+| 1309 | Stop Watch chest, 8-1 | |
+| 1310 | Courage Shell chest, 8-2 | |
+| 1311 | Life Shroom chest, 8-2 | |
+| 1312 | Ice Storm chest, 8-3 | |
 | 1313 | Unknown | |
 | 1315 | Unknown | |
-| 1316 | Unknown | |
-| 1317 | Unknown | |
-| 1318 | Unknown | |
-| 1319 | Unknown | |
-| 1320 | Unknown | |
-| 1321 | Unknown | |
-| 1322 | Unknown | |
-| 1323 | Unknown | |
-| 1324 | Unknown | |
-| 1325 | Unknown | |
-| 1326 | Unknown | |
-| 1327 | Unknown | |
+| 1316 | Hogarithm room puzzle solved, 8-3 | |
+| 1317 | Skellobit room puzzle solved, 8-3 | |
+| 1318-1327 | 10 individual Cooking Mistakes, only accessible by selecting that option when fake Merlee asks her third question in 8-2 | |
+
