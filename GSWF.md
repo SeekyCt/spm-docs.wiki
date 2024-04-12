@@ -309,92 +309,69 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1104 | Unknown | |
 | 1105 | Unknown | |
 | 1106 | Unknown | |
-| 1205 | Unknown | |
-| 1206 | Unknown | |
-| 1207 | Unknown | |
-| 1208 | Unknown | |
-| 1209 | Unknown | |
-| 1210 | Unknown | |
-| 1211 | Unknown | |
-| 1212 | Unknown | |
-| 1213 | Unknown | |
-| 1214 | Unknown | |
-| 1215 | Unknown | |
-| 1216 | Unknown | |
-| 1217 | Unknown | |
-| 1218 | Unknown | |
-| 1219 | Unknown | |
-| 1220 | Unknown | |
+| 1205 | Ladder Block in water switch room, 7-1 | |
+| 1206 | Luvbi runs to locked door after Dorguy the 1st | |
+| 1207 | Luvbi runs to Dorguy the 2nd | |
+| 1208 | Luvbi runs to locked door after Dorguy the 2nd | |
+| 1209 | Luvbi runs to Dorguy the 3rd | |
+| 1210 | Luvbi runs to Star Block (Unused/impossible without hacks, only occurs if sequence < 325 when entering an4_09) | |
+| 1211 | Talking to Dorguy the 1st for the first time | |
+| 1212 | Talking to the D-Men guarding Bowser's door for the first time | |
+| 1213 | Talking to Dorguy the 2nd for the first time | |
+| 1214 | Talking to Hagra for the first time | |
+| 1215 | Talking to Hagitha for the first time | |
+| 1216 | Talking to Hagnes for the first time | |
+| 1217 | Accepting Hagitha's quest | |
+| 1218 | Talking to the D-Man that Hagitha wants a show recording from | |
+| 1219 | Talking to Hagitha afterward | |
+| 1220 | Finish listening to Hagnes' story | |
 | 1221 | Unknown | |
-| 1222 | Unknown | |
-| 1223 | Unknown | |
-| 1224 | Unknown | |
-| 1225 | Unknown | |
-| 1226 | Unknown | |
-| 1227 | Unknown | |
-| 1228 | Unknown | |
-| 1229 | Unknown | |
-| 1230 | Unknown | |
-| 1231 | Unknown | |
-| 1232 | Unknown | |
-| 1233 | Unknown | |
-| 1234 | Unknown | |
-| 1235 | Unknown | |
-| 1236 | Unknown | |
-| 1237 | Unknown | |
-| 1238 | Unknown | |
-| 1239 | Unknown | |
-| 1240 | Unknown | |
-| 1241 | Unknown | |
-| 1242 | Unknown | |
-| 1243 | Unknown | |
-| 1244 | Unknown | |
-| 1245 | Unknown | |
-| 1246 | Unknown | |
-| 1247 | Unknown | |
-| 1248 | Unknown | |
-| 1249 | Unknown | |
-| 1250 | Unknown | |
-| 1251 | Unknown | |
-| 1252 | Unknown | |
-| 1253 | Unknown | |
-| 1254 | Unknown | |
-| 1255 | Unknown | |
-| 1256 | Unknown | |
-| 1257 | Unknown | |
-| 1258 | Unknown | |
-| 1259 | Unknown | |
-| 1260 | Unknown | |
-| 1261 | Unknown | |
-| 1262 | Unknown | |
-| 1263 | Unknown | |
-| 1264 | Unknown | |
-| 1265 | Unknown | |
-| 1266 | Unknown | |
-| 1267 | Unknown | |
-| 1268 | Unknown | |
-| 1269 | Unknown | |
+| 1222 | 7-4 elevator position (0 is grounded, 1 is midair) | |
+| 1223 | Talking to Novbi (elevator operator) for the first time | |
+| 1224 | Freeing Monbi from ice | |
+| 1225 | Freeing Sprinbi from ice | |
+| 1226 | Freeing Saturbi from ice | |
+| 1227 | Freeing Wenbi from ice | |
+| 1228 | Freeing Fribi from ice | |
+| 1229 | Freeing Winbi from ice | |
+| 1230 | Freeing Thurbi from ice | |
+| 1231 | Freeing Rainbi from ice | |
+| 1232 | Freeing Sumbi from ice | |
+| 1233 | Freeing Janbi from ice | |
+| 1234 | Freeing Blubi from ice | |
+| 1235 | Obtaining the Blue Orb | |
+| 1236 | Obtaining the Yellow Orb | |
+| 1237 | Obtaining the Red Orb | |
+| 1238 | Opening the big chest to find a hiding Nimbi | |
+| 1239 | Blue Orb placed in altar | |
+| 1240 | Red Orb placed in altar | |
+| 1241 | Yellow Orb placed in altar | |
+| 1242 | Hitting the blue switch to spawn pipe between an3_15 <-> an3_02 | |
+| 1243 | Using the elevator to go up for the first time | |
+| 1244-1267 | Brick Blocks in the water switch room, 7-1 | |
+| 1268 | Super Shroom Shake on pipe, 7-1 | |
+| 1269 | Long Last Shake behind rock, 7-1 | |
 | 1270 | Unknown | |
 | 1271 | Unknown | |
-| 1272 | Unknown | |
-| 1273 | Unknown | |
-| 1274 | Unknown | |
-| 1275 | Unknown | |
-| 1276 | Unknown | |
-| 1277 | Unknown | |
-| 1278 | Unknown | |
-| 1279 | Unknown | |
-| 1280 | Unknown | |
-| 1281 | Unknown | |
-| 1282 | Unknown | |
-| 1283-1284 | Unknown - an1_06 related | (Forgotten) 
-| 1285 | Unknown | |
-| 1286 | Unknown | |
-| 1287 | Unknown | |
-| 1288 | Unknown | |
-| 1289 | Unknown | |
+| 1272 | Ruff Puff card chest, 7-3 | |
+| 1273 | Thunder Rage chest, 7-3 | |
+| 1274 | Gold Bar chest, 7-3 | |
+| 1275 | Shooting Star, 7-4 | |
+| 1276 | Ultra Shroom Shake chest, 7-4 | |
+| 1277 | Spiky Skellobit card chest, 7-4 | |
+| 1278 | Skellobit card chest, 7-4 | |
+| 1279 | Skellobomber card chest, 7-4 | |
+| 1280 | Ghost Shroom card chest, 7-3 | |
+| 1281 | Dark Boo card chest, 7-2 | |
+| 1282 | Dry Bones card chest, 7-1 | |
+| 1283-1284 | Gray blocks in water switch room pushed to the floor |
+| 1285 | Gigabyte killed to reveal chest, 7-1 | |
+| 1286 | Peach (3) card chest | |
+| 1287 | Gigabyte killed to reveal chest, 7-4 | |
+| 1288 | Cooking Disk (PU) chest | |
+| 1289 | Long Last Shake chest, 7-3 | |
 | 1290 | Unknown | |
-| 1291 | Unknown | |
+| 1291 | Entering the room full of coins for the first time, 7-2 | |
 | 1301 | Unknown | |
 | 1302 | Unknown | |
 | 1303 | Unknown | |
