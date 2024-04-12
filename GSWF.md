@@ -109,7 +109,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 510  | Unknown | |
 | 511  | Unknown | |
 | 512  | Unknown | |
-| 513  | Flipside 1st Floor crack broken | |
+| 513  | Flipside 1st Floor crack blown up | |
 | 514  | Flipside 1st Floor rift fleeped | |
 | 515  | Blue switch hit to unlock Mirror Hall path | |
 | 516  | Unknown | |
@@ -164,52 +164,52 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 608  | Ghost Shroom behind rock, 1-3 | |
 | 609  | Life Shroom chest, 1-4 | |
 | 610  | Boomboxer card on top of Watchitt's house, 1-2 | |
-| 611  | Unknown | |
+| 611  | Squiglet card on top of Bestovius' house, 1-1 | |
 | 612  | Shroom Shake chest, 1-1 | |
 | 613  | Buzzy Beetle card chest, 1-4 | |
 | 614  | Shell Shock in Bestovius' house, 1-1 | |
 | 615  | Fire Burst in Bestovius' house, 1-1 | |
 | 616  | Shroom Shake in Bestovius' house, 1-1 | |
-| 617  | Triggers when entering the pipe room with 48 coins, 1-2 (Effect Unknown!) | |
+| 617  | Toggles Red Bridge sign text from "Bridge closed!" to "Only heroes may pass." (Only triggers if sequence >= 22 when entering he2_02 or he2_08) | |
 | 618  | Red & Green card in Green's house, 1-2 | |
 | 619  | Ladder block next to floating door hit, 1-2 | |
 | 620  | Ladder block leading to clouds hit, 1-2 | |
-| 701  | Unknown | |
-| 702  | Unknown | |
-| 703  | Unknown | |
-| 704  | Unknown | |
-| 705  | Unknown | |
-| 706  | Unknown | |
-| 707  | Unknown | |
-| 708  | Unknown | |
-| 709  | Unknown | |
-| 710  | Unknown | |
-| 711  | Unknown | |
-| 712  | Unknown | |
-| 713  | Unknown | |
-| 714  | Unknown | |
+| 701  | Ladder block to right of mansion hit, 2-2 | |
+| 702  | Entering the vault code, 2-3 | |
+| 703  | Looting the vault, 2-3 | |
+| 704  | Unlocking the VIP generator room, 2-3 | |
+| 705  | Ladder Block leading to vault hit, 2-3 | |
+| 706  | Agreeing to farm electricity by hitting blocks, 2-3 | |
+| 707  | Blowing up crack in Room 07, 2-4 | |
+| 708  | Blowing up crack in Room 08, 2-4 | |
+| 709  | Entering the VIP generator room for the first time, 2-3 | |
+| 710  | Entering the block generator room for the first time, 2-3 | |
+| 711  | Stationary mushroom trap activated, 2-2 (never resets, has no obvious effect) | |
+| 712  | Coin trap activated, 2-2 (never resets, has no obvious effect) | |
+| 713  | Spiked ceiling trap activated for the first time, 2-2 | |
+| 714  | Moving mushroom trap activated, 2-2 (never resets, has no obvious effect) | |
 | 715  | Unknown | |
 | 716  | Unknown | |
 | 717  | Unknown | |
 | 718  | Unknown | |
-| 719  | Unknown | |
-| 720  | Unknown | |
-| 721  | Unknown | |
-| 722  | Unknown | |
-| 723  | Unknown | |
-| 724  | Unknown | |
-| 725  | Unknown | |
-| 726  | Unknown | |
-| 727  | Unknown | |
-| 729  | Unknown | |
-| 730  | Unknown | |
-| 731  | Unknown | |
-| 732  | Unknown | |
-| 733  | Unknown | |
-| 734  | Killing the 2-1 Squiglets & Squig | |
-| 735  | 2-1 Key Chest | |
-| 737  | Unknown | |
-| 738  | Unknown | |
+| 719  | Slim chest opened, 2-3 | |
+| 720  | Agreeing to pay Conn 100 Rubees for information, 2-3 | |
+| 721  | Agreeing to pay Cap 1 Rubee for information, 2-3 | |
+| 722  | Agreeing to pay Stock 10,000 Rubees for information, 2-3 | |
+| 723  | Talking to the Ackpow in the VIP generator room for the first time, 2-3 | |
+| 724  | Talking to the Ackpow in the Mushroom block room for the first time, 2-3 | |
+| 725  | Receive Rubees from the Ackpow in the VIP generator room, 2-3 (never resets, has no obvious effect) | |
+| 726  | Shroom Shake in a hidden passageway, 2-4 | |
+| 727  | Shlurp killed to permanently activate stationary mushroom trap exit, 2-2 | |
+| 729  | Stop Watch chest, 2-2 | |
+| 730  | Cursya card chest, 2-2 | |
+| 731  | Boo card chest, 2-3 | |
+| 732  | Shlurp card chest, 2-1 | |
+| 733  | Swooper card chest, 2-1 | |
+| 734  | Defeating the Squiglets & Squig to reveal chest, 2-1 | |
+| 735  | Obtaining the key, 2-1 | |
+| 737  | Blowing up crack to reveal hole in the wall, 2-1 | |
+| 738  | Watchitt card chest, 2-1 | |
 | 801  | Unknown | |
 | 802  | Unknown, Francis door related | |
 | 803  | Unknown, Francis door related | |
