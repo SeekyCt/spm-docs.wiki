@@ -267,7 +267,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1015 | Hitting the blue switch to reveal platforms to a TV, 5-2 | |
 | 1016 | Revealing the Fire Tablet | |
 | 1017 | Unknown | |
-| 1018 | Blowing up a rock to reveal a door in an unused 5-2 map (gn3_02) | |
+| 1018 | Blowing up a rock to reveal a door in an unused 5-3 map (gn3_02) | |
 | 1019 | Unknown | |
 | 1020 | Talking to Hornfels during 5-3 | |
 | 1021 | Unknown | |
@@ -314,7 +314,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1207 | Luvbi runs to Dorguy the 2nd | |
 | 1208 | Luvbi runs to locked door after Dorguy the 2nd | |
 | 1209 | Luvbi runs to Dorguy the 3rd | |
-| 1210 | Luvbi runs to Star Block (Unused/impossible without hacks, only occurs if sequence < 325 when entering an4_09) | |
+| 1210 | Luvbi runs to Star Block (Unused/impossible without hacks, only occurs if sequence < 325 when entering an2_09) | |
 | 1211 | Talking to Dorguy the 1st for the first time | |
 | 1212 | Talking to the D-Men guarding Bowser's door for the first time | |
 | 1213 | Talking to Dorguy the 2nd for the first time | |
