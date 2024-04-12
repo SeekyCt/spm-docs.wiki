@@ -40,7 +40,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 384  | Whacka appears on screen | |
 | 385  | Responding "Far away, probably." to Norite, 5-1 | |
 | 386  | 3D tutorial text seen | |
-| 387  | Unknown | |
+| 387  | "Defeat enemies to earn points" text seen, 1-1 | |
 | 389  | Wracktail defeated, copy 1 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 392  | Mushroom text seen | |
 | 393  | Unknown | |
@@ -156,22 +156,22 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 584  | Unknown | |
 | 601  | Unknown | |
 | 602  | Unknown | |
-| 603  | Unknown | |
-| 604  | Unknown | |
-| 605  | Unknown | |
-| 606  | Unknown | |
-| 607  | Unknown | |
-| 608  | Unknown | |
-| 609  | Unknown | |
-| 610  | Unknown | |
+| 603  | Goomba card behind pipe, 1-1 | |
+| 604  | Koopa Troopa card chest, 1-1 | |
+| 605  | Paratroopa card chest, 1-2 | |
+| 606  | Squig card behind rock, 1-3 | |
+| 607  | Courage Shell behind rock, 1-3 | |
+| 608  | Ghost Shroom behind rock, 1-3 | |
+| 609  | Life Shroom chest, 1-4 | |
+| 610  | Boomboxer card on top of Watchitt's house, 1-2 | |
 | 611  | Unknown | |
-| 612  | 1-1 Shroom Shake Chest | |
-| 613  | Unknown | |
-| 614  | Unknown | |
-| 615  | Unknown | |
-| 616  | Unknown | |
-| 617  | Unknown | |
-| 618  | Unknown | |
+| 612  | Shroom Shake chest, 1-1 | |
+| 613  | Buzzy Beetle card chest, 1-4 | |
+| 614  | Shell Shock in Bestovius' house, 1-1 | |
+| 615  | Fire Burst in Bestovius' house, 1-1 | |
+| 616  | Shroom Shake in Bestovius' house, 1-1 | |
+| 617  | Triggers when entering the pipe room with 48 coins, 1-2 (Effect Unknown!) | |
+| 618  | Red & Green card in Green's house, 1-2 | |
 | 619  | Ladder block next to floating door hit, 1-2 | |
 | 620  | Ladder block leading to clouds hit, 1-2 | |
 | 701  | Unknown | |
