@@ -184,14 +184,14 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 708  | Blowing up crack in Room 08, 2-4 | |
 | 709  | Entering the VIP generator room for the first time, 2-3 | |
 | 710  | Entering the block generator room for the first time, 2-3 | |
-| 711  | Stationary mushroom trap activated, 2-2 (never resets, has no obvious effect) | |
-| 712  | Coin trap activated, 2-2 (never resets, has no obvious effect) | |
+| 711  | Stationary mushroom trap activated, 2-2 | |
+| 712  | Coin trap activated, 2-2 | |
 | 713  | Spiked ceiling trap activated for the first time, 2-2 | |
-| 714  | Moving mushroom trap activated, 2-2 (never resets, has no obvious effect) | |
-| 715  | Unknown | |
-| 716  | Unknown | |
-| 717  | Unknown | |
-| 718  | Unknown | |
+| 714  | Moving mushroom trap activated, 2-2 | |
+| 715  | Talking to Mimi for the first time, 2-2 | |
+| 716  | Talking to Mimi, 2-2 (only if GSWF 715 & 713 = 0x1) | |
+| 717  | Talking to Mimi, 2-2 (only if GSWF 715 & 713 & 711 = 0x1) | |
+| 718  | Talking to Mimi, 2-2 (only if GSWF 715 & 713 & 711 & 712 = 0x1) | |
 | 719  | Slim chest opened, 2-3 | |
 | 720  | Agreeing to pay Conn 100 Rubees for information, 2-3 | |
 | 721  | Agreeing to pay Cap 1 Rubee for information, 2-3 | |
