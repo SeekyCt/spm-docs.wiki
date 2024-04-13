@@ -253,37 +253,37 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 912  | Catch Card SP hidden within brick blocks, 4-3 | |
 | 916  | Entering sp4_09 for the first time, 4-4 (Only possible by hacking the player into sp4_09, effect unknown) | |
 | 917  | Unknown | |
-| 1001 | Unknown | |
-| 1002 | Unknown | |
-| 1003 | Unknown | |
-| 1004 | Water Tablet collected | |
-| 1005 | Stone Tablet collected | |
-| 1006 | Fire Tablet collected | |
-| 1007 | Hitting the blue switch to reveal platforms to the Fire Tablet room | |
+| 1001 | Talking to Jasperoid for the first time before solving the first block puzzle, 5-1 | |
+| 1002 | Saying no to Jasperoid after saying "please" 5 times, 5-1 | |
+| 1003 | After Jasperoid tells you the second block puzzle code for the first time, 5-1 | |
+| 1004 | Water Tablet collected, 5-2 | |
+| 1005 | Stone Tablet collected, 5-2 | |
+| 1006 | Fire Tablet collected, 5-2 | |
+| 1007 | Hitting the blue switch to reveal platforms to the Fire Tablet room, 5-2 | |
 | 1008 | Unknown | |
 | 1009-1012 | Brick Blocks covering a blue switch, 5-2 | |
 | 1013 | Stone Tablet spawn triggered | |
 | 1014 | Fleeping a rift to reveal a blue switch, 5-2 | |
 | 1015 | Hitting the blue switch to reveal platforms to a TV, 5-2 | |
 | 1016 | Revealing the Fire Tablet | |
-| 1017 | Unknown | |
+| 1017 | After cutscene with Cragley and _either_ Hornfels or Monzo | |
 | 1018 | Blowing up a rock to reveal a door in an unused 5-3 map (gn3_02) | |
 | 1019 | Unknown | |
 | 1020 | Talking to Hornfels during 5-3 | |
-| 1021 | Unknown | |
+| 1021 | Ladder Block is hit in the Hornfels room, 5-3 | |
 | 1022 | Talking to Monzo during 5-3 | |
 | 1023 | Unknown | |
 | 1024 | Unknown | |
 | 1025 | Unknown | |
 | 1026 | Unknown | |
-| 1027 | Unknown | |
-| 1028 | Unknown | |
-| 1029 | Unknown | |
+| 1027 | Hammering the yellow block to the far left of the Mega Star room, 5-3 | |
+| 1028 | Hammering the yellow block blocking the door to the end of the level, 5-3 | |
+| 1029 | Hammering the yellow block to the far right of the Mega Star room, 5-3 | |
 | 1030 | Floro Cragnien Scanner cutscene seen | |
-| 1031 | Unknown | |
-| 1032 | Unknown | |
-| 1033 | Unknown | |
-| 1034 | Unknown | |
+| 1031 | Crack blown up below King Croacus the Fourth painting, 5-4 | |
+| 1032 | Crack blown up below King Croacus the Third painting, 5-4 | |
+| 1033 | Crack blown up below Queen Croacus the Second painting, 5-4 | |
+| 1034 | Crack blown up below King Croacus the First painting, 5-4 | |
 | 1035 | Cooking Disk G chest, 5-1 | |
 | 1036 | Moon Cleft card, 5-1 | |
 | 1037 | Primordial Fruit, 5-2 | |
@@ -291,7 +291,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1039 | Spania card, 5-3 | |
 | 1040 | POW Block, 5-4 | |
 | 1041 | Floro Cragnien card, 5-4 | |
-| 1042 | Unknown | |
+| 1042 | Stone Buzzy card chest, 5-2 | |
 | 1043 | Unknown | |
 | 1044 | Killing the 5-1 Shlorps | |
 | 1045 | Bowser (2) chest, 5-1 | |
