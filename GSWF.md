@@ -224,7 +224,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 812  | 2323 key obtained, 3-4 | |
 | 816  | Blue/pink switch toggle, 3-3 (0 = blue, 1 = pink) | |
 | 817  | Yellow post in inner tree ground-pounded to spawn ladder, 3-3 | |
-| 818  | Unknown | |
+| 818  | Barry obtained, 3-1 | |
 | 819  | Yellow post in lower tree ground-pounded to spawn platform, 3-3 | |
 | 820  | Unknown | |
 | 821  | Catch Card SP in background, 3-1 | |
@@ -239,19 +239,19 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 831  | Ladder Block leading to high-up door is hit, 3-1 | |
 | 832  | Thunder Rage chest in Blomeba room, 3-1 | |
 | 833  | Defeating the Blomeba to spawn a pipe, 3-1 | |
-| 901  | Unknown | |
-| 902  | Unknown | |
+| 901  | Entering Twinkle Mart for the first time | |
+| 902  | Squeezing Squirps into the left or right hole in sp3_02 (0 = left, 1 = right, only has an effect if sequence = 155 or 156) | |
 | 903  | Unknown | |
-| 904  | Unknown | |
-| 905  | Piccolo card in an unused 4-4 map (sp4_09) | |
-| 906  | Unknown | |
-| 907  | Unknown | |
-| 908  | Unknown | |
-| 909  | Unknown | |
-| 910  | Unknown | |
-| 911  | Unknown | |
-| 912  | Unknown | |
-| 916  | Unknown | |
+| 904  | Hitting the blue switch to reveal brown block platforms, 4-2 | |
+| 905  | Piccolo card chest, 4-4 (Only possible by hacking the player into sp4_09) | |
+| 906  | Foton card behind rock, 4-1 | |
+| 907  | Catch Card SP behind rock, 4-1 | |
+| 908  | Ultra Shroom Shake hidden in chasm, 4-2 | |
+| 909  | Space Food hidden behind pipe, 4-2 | |
+| 910  | Shooting Star hidden behind brick blocks, 4-3 | |
+| 911  | Ghost Shroom hidden behind brick blocks, 4-3 | |
+| 912  | Catch Card SP hidden within brick blocks, 4-3 | |
+| 916  | Entering sp4_09 for the first time, 4-4 (Only possible by hacking the player into sp4_09, effect unknown) | |
 | 917  | Unknown | |
 | 1001 | Unknown | |
 | 1002 | Unknown | |
