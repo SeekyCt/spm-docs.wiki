@@ -43,7 +43,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 387  | "Defeat enemies to earn points" text seen, 1-1 | |
 | 389  | Wracktail defeated, copy 1 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 392  | Mushroom text seen | |
-| 393  | Unknown | |
+| 393  | Mega Star text seen | |
 | 394  | Fast Flower text seen | |
 | 395  | Slow Flower text seen | |
 | 396  | Happy Flower text seen | |
