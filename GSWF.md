@@ -111,7 +111,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 512  | Unknown | |
 | 513  | Flipside 1st Floor crack blown up | |
 | 514  | Flipside 1st Floor rift fleeped | |
-| 515  | Blue switch hit to unlock Mirror Hall path | |
+| 515  | Blue switch is hit to unlock Mirror Hall path | |
 | 516  | Unknown | |
 | 517  | Unknown | |
 | 518  | Flopside Pit barrier unlocked | |
@@ -172,13 +172,13 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 616  | Shroom Shake in Bestovius' house, 1-1 | |
 | 617  | Toggles Red Bridge sign text from "Bridge closed!" to "Only heroes may pass." (Only triggers if sequence >= 22 when entering he2_02 or he2_08) | |
 | 618  | Red & Green card in Green's house, 1-2 | |
-| 619  | Ladder block next to floating door hit, 1-2 | |
-| 620  | Ladder block leading to clouds hit, 1-2 | |
+| 619  | Ladder block next to floating door is hit, 1-2 | |
+| 620  | Ladder block leading to clouds is hit, 1-2 | |
 | 701  | Ladder block to right of mansion hit, 2-2 | |
 | 702  | Entering the vault code, 2-3 | |
 | 703  | Looting the vault, 2-3 | |
 | 704  | Unlocking the VIP generator room, 2-3 | |
-| 705  | Ladder Block leading to vault hit, 2-3 | |
+| 705  | Ladder Block leading to vault is hit, 2-3 | |
 | 706  | Agreeing to farm electricity by hitting blocks, 2-3 | |
 | 707  | Blowing up crack in Room 07, 2-4 | |
 | 708  | Blowing up crack in Room 08, 2-4 | |
@@ -210,35 +210,35 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 735  | Obtaining the key, 2-1 | |
 | 737  | Blowing up crack to reveal hole in the wall, 2-1 | |
 | 738  | Watchitt card chest, 2-1 | |
-| 801  | Unknown | |
-| 802  | Unknown, Francis door related | |
-| 803  | Unknown, Francis door related | |
-| 804  | Unknown, Francis door related | |
-| 805  | Unknown, Francis door related | |
-| 806  | Unknown | |
-| 807  | Unknown | |
-| 808  | Unknown | |
-| 809  | Unknown | |
-| 810  | Unknown | |
-| 811  | Unknown | |
-| 812  | Unknown | |
-| 816  | Unknown | |
-| 817  | Unknown | |
+| 801  | Talking to Barry for the first time, 3-1 | |
+| 802  | Cat guardian's left key slot is unlocked, 3-4 | |
+| 803  | Cat guardian's right key slot is unlocked, 3-4 | |
+| 804  | Cat guardian spawns the door to Francis' room, 3-4 | |
+| 805  | Cat guardian detects both keys and starts dialogue for the first time, 3-4 | |
+| 806  | Left hanging door falls to ground, 3-4 | |
+| 807  | Right hanging door falls to ground, 3-4 | |
+| 808  | 2828 SecuriMeow accepts password and creates door, 3-4 | |
+| 809  | 2323 SecuriMeow accepts password and creates elevator, 3-4 | |
+| 810  | Gray bridge spawns, 3-4 | |
+| 811  | 2828 key obtained, 3-4 | |
+| 812  | 2323 key obtained, 3-4 | |
+| 816  | Blue/pink switch toggle, 3-3 (0 = blue, 1 = pink) | |
+| 817  | Yellow post in inner tree ground-pounded to spawn ladder, 3-3 | |
 | 818  | Unknown | |
-| 819  | Unknown | |
+| 819  | Yellow post in lower tree ground-pounded to spawn platform, 3-3 | |
 | 820  | Unknown | |
-| 821  | Unknown | |
-| 822  | Unknown | |
-| 823  | Unknown | |
-| 825  | Unknown | |
-| 826  | Unknown | |
-| 827  | Unknown | |
-| 828  | Unknown | |
+| 821  | Catch Card SP in background, 3-1 | |
+| 822  | Catch Card SP hiding behind pipe, 3-1 (ta1_06)| |
+| 823  | Gold Bar chest, 3-2 | |
+| 825  | Ice Storm in background, 3-1 | |
+| 826  | Magikoopa card chest, 3-1 (ta1_07) | |
+| 827  | Defeating Chain Chomps to reveal chest, 3-3 (ta3_07) | |
+| 828  | Peach (2) card chest | |
 | 829  | Unknown | |
-| 830  | Unknown | |
-| 831  | Unknown | |
-| 832  | Unknown | |
-| 833  | Unknown | |
+| 830  | Prison puzzle solved, 3-4 | |
+| 831  | Ladder Block leading to high-up door is hit, 3-1 | |
+| 832  | Thunder Rage chest in Blomeba room, 3-1 | |
+| 833  | Defeating the Blomeba to spawn a pipe, 3-1 | |
 | 901  | Unknown | |
 | 902  | Unknown | |
 | 903  | Unknown | |
@@ -295,7 +295,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1043 | Unknown | |
 | 1044 | Killing the 5-1 Shlorps | |
 | 1045 | Bowser (2) chest, 5-1 | |
-| 1046 | Ladder block hit, 5-3 | |
+| 1046 | Ladder block is hit, 5-3 | |
 | 1047 | Blowing up a rock to reveal a door, 5-3 | |
 | 1048 | Yellow Block blocking the way to the rightmost minecart room | |
 | 1049 | Unknown | |
