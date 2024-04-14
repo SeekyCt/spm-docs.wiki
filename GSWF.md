@@ -303,12 +303,12 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1051 | Unknown | |
 | 1052 | Unknown | |
 | 1053 | Ultra Shroom Shake, 5-2 | |
-| 1101 | Unknown | |
-| 1102 | Unknown | |
-| 1103 | Unknown | |
-| 1104 | Unknown | |
-| 1105 | Unknown | |
-| 1106 | Unknown | |
+| 1101 | Walking on Jade Blooper's stage for the first time in postgame | |
+| 1102 | Obtaining the cards from King Sammer | |
+| 1103 | Entering 6-3 in postgame | |
+| 1104 | Entering 6-4 in postgame | |
+| 1105 | Entering 6-2 in postgame | |
+| 1106 | Entering the Chapter 6 door in postgame | |
 | 1205 | Ladder Block in water switch room, 7-1 | |
 | 1206 | Luvbi runs to locked door after Dorguy the 1st | |
 | 1207 | Luvbi runs to Dorguy the 2nd | |
