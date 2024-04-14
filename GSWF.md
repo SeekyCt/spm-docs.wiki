@@ -9,15 +9,15 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 |------|-------------|----------|
 | 2    | Save block tutorial text seen | |
 | 3    | Unknown | |
-| 4    | Unknown | |
-| 5    | Unknown | |
-| 6    | Merluvlee tutorial text seen | |
+| 4    | Talking to Tinga for the first time | |
+| 5    | Talking to Inga for the first time | |
+| 6    | Talking to Merluvlee for the first time | |
 | 7    | Talking to Garson for the first time | |
 | 8    | Talking to Carson for the first time | |
-| 9    | "First time here?" text from Howzit | |
+| 9    | Talking to any Howzit for the first time | |
 | 10   | Unknown | |
-| 11   | Unknown | |
-| 12   | Unknown | |
+| 11   | Talking to Merlee in Flopside for the first time | |
+| 12   | Talking to Saffron for the first time | |
 | 13   | Talking to Dyllis for the first time | |
 | 14   | Talking to Flamm for the first time | |
 | 15   | Talking to Flimm for the first time | |
@@ -28,7 +28,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 20   | Talking to the InterNed for the first time | |
 | 21   | InterNed jukebox is active | |
 | 23   | Unknown | |
-| 24   | Unknown | |
+| 24   | Entering an Itty Bits shop for the first time | |
 | 25-56 | Unknown - Garson related | evt_shop_johoya_init |
 | 58-89 | Unknown - Garson related | evt_shop_johoya_init |
 | 91-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
@@ -56,23 +56,22 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 404  | Unknown | |
 | 405  | Unknown - possibly InterNed jukebox related | |
 | 406  | Unknown | |
-| 407  | Shop Explanation | |
-| 408  | "First time here?" text from Notso | |
+| 407  | Hearing the item shop explanation for the first time | |
+| 408  | Talking to Notso for the first time | |
 | 409  | Wracktail defeated, copy 2 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
-| 410  | Unknown | |
-| 411  | Unknown | |
-| 412  | Unknown | |
-| 413  | Unknown | |
-| 414  | Unknown | |
-| 415  | Unknown | |
-| 416  | Unknown | |
-| 417  | Unknown | |
-| 418  | Unknown | |
-| 419  | Unknown | |
+| 410  | Accepting Merlee's request to obtain a Crystal Ball from Merluvlee | |
+| 411  | Accepting Merluvlee's request to obtain the Training Machine from Bestovius | |
+| 412  | Accepting Bestovius' request to obtain the You-Know-What from Watchitt | |
+| 413  | Accepting Watchitt's request to obtain an Autograph from Merlumina | |
+| 414  | Receiving an Autograph from Merlumina | |
+| 415  | Receiving the You-Know-What from Watchitt | |
+| 416  | Receiving the Training Machine from Bestovius | |
+| 417  | Receiving the Crystal Ball from Merluvlee | |
+| 418-419  | Receiving the Random House Key from Merlee (both are set simultaneously) | |
 | 420  | Low HP tutorial text seen | |
 | 421  | Unknown | |
 | 422  | Unknown | |
-| 423-430 | Unknown | (Forgotten) |
+| 423-430  | Track which Flipside Arcade high score updates have occurred based on sequence position when viewing high scores | |
 | 431  | Unknown | |
 | 433  | Tippi card, Flipside Pit Floor 10 | |
 | 434  | Thoreau card, Flipside Pit Floor 20 | |
@@ -138,7 +137,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 545-548 | Revealing the block path between both sides of Flipside B2 | |
 | 549-563 | Revealing the block path to the Cooking Disk W chest in Flopside 3rd Floor | |
 | 564-568 | Revealing the block path between both sides of Flopside B2 | |
-| 569  | Unknown | |
+| 569  | Revealing the platform underneath a pipe in Flopside 2nd Floor | |
 | 570  | Talking to the InterChet for the first time | |
 | 571  | Showing the InterChet the Golden Card | |
 | 572  | Using the Dining Specializer for the first time | |
