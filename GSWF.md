@@ -8,7 +8,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | GSWF | Description | Evidence |
 |------|-------------|----------|
 | 2    | Save block tutorial text seen | |
-| 3    | Unknown | |
+| 3    | Unused; always 0. Read by three scripts but is never written to. | |
 | 4    | Talking to Tinga for the first time | |
 | 5    | Talking to Inga for the first time | |
 | 6    | Talking to Merluvlee for the first time | |
@@ -300,9 +300,9 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1045 | Bowser (2) chest, 5-1 | |
 | 1046 | Ladder block is hit, 5-3 | |
 | 1047 | Blowing up a rock to reveal a door, 5-3 | |
-| 1048 | Yellow Block blocking the way to the rightmost minecart room | |
-| 1049 | Unknown | |
-| 1050 | Unknown | |
+| 1048 | Hammering the yellow block obstructing door to the rightmost minecart room, 5-3 | |
+| 1049 | Hammering the yellow block in gn3_05 | |
+| 1050 | Shroom Shake chest in gn3_05 | |
 | 1051 | Unknown | |
 | 1052 | Unknown | |
 | 1053 | Ultra Shroom Shake, 5-2 | |
