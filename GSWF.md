@@ -18,13 +18,13 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 10   | Unknown | |
 | 11   | Unknown | |
 | 12   | Unknown | |
-| 13   | Unknown | |
+| 13   | Talking to Dyllis for the first time | |
 | 14   | Flamm tutorial text seen | |
 | 15   | Unknown | |
 | 16   | Unknown | |
-| 17   | Hoodin tutorial text seen | |
-| 18   | Boodin tutorial text seen| |
-| 19   | Unknown | |
+| 17   | Talking to Hoodin for the first time | |
+| 18   | Talking to Boodin for the first time | |
+| 19   | Talking to Boodin when he restocks | |
 | 20   | Unknown | |
 | 21   | Unknown | |
 | 23   | Unknown | |
@@ -103,56 +103,56 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 504  | Flopside B2 Yellow Block | |
 | 505  | Blue Switch produced from Yellow Block, Flopside B2 | |
 | 506  | Power Plus Chest, Flopside B2 | |
-| 507  | Unknown | |
+| 507  | Yellow Block broken in Flopside B1 Outskirts | |
 | 508  | Mirror Hall barrier broken | |
 | 509  | Unknown | |
 | 510  | Unknown | |
-| 511  | Unknown | |
+| 511  | Chapter 4 Heart Pillar spawned after ground pounding the posts in Flipside 2nd Floor | |
 | 512  | Unknown | |
 | 513  | Flipside 1st Floor crack blown up | |
 | 514  | Flipside 1st Floor rift fleeped | |
 | 515  | Blue switch is hit to unlock Mirror Hall path | |
-| 516  | Unknown | |
-| 517  | Unknown | |
+| 516  | Peach's hair is done by Bleu | |
+| 517  | Piccolo chest opened | |
 | 518  | Flopside Pit barrier unlocked | |
-| 519  | Unknown | |
+| 519  | Yellow Block broken in Flopside 2nd Floor | |
 | 520  | Unknown | |
-| 521  | Unknown | |
-| 522  | Unknown | |
-| 523  | Unknown | |
+| 521  | The InterChet card chest | |
+| 522  | Merluvlee card chest | |
+| 523  | Merlon card chest | |
 | 524  | Piccolo card, Flopside B1 Outskirts | |
 | 525  | Barry card, Flopside B2 | |
-| 526  | Unknown | |
-| 527  | Unknown | |
-| 528  | Unknown | |
-| 529  | Unknown | |
-| 530  | Welderberg's Explanation (mac_05) | |
-| 531  | Welderberg's Explanation (mac_12) | |
-| 532  | Welderberg's Explanation (mac_15) | |
-| 533  | Blue Pipe (mac_05 <-> mac_02) | |
-| 534  | Blue Pipe (mac_12 <-> mac_02) | |
-| 535  | Blue Pipe (mac_15 <-> mac_12) | |
-| 536  | Unknown | |
+| 526  | Piccolo block in Flipside 3rd Floor disappears | |
+| 527  | Merlee card chest | |
+| 528  | Piccolo block in Flopside 3rd Floor disappears | |
+| 529  | Nolrem card chest | |
+| 530  | Welderberg's explanation (mac_05) | |
+| 531  | Welderberg's explanation (mac_12) | |
+| 532  | Welderberg's explanation (mac_15) | |
+| 533  | Blue Pipe built (mac_05 <-> mac_02) | |
+| 534  | Blue Pipe built (mac_12 <-> mac_02) | |
+| 535  | Blue Pipe built (mac_15 <-> mac_12) | |
+| 536  | Random House Key unlocks Piccolo chest house | |
 | 537  | Golden Card Chest | |
-| 538-544 | Unknown - Flipside tattle related | (Forgotten) |
-| 545-548 | Unknown - Flipside tattle related | (Forgotten) |
-| 549-563 | Unknown - Flipside tattle related | (Forgotten) |
-| 564-568 | Unknown - Flipside tattle related | (Forgotten) |
+| 538-544 | Revealing the block path to the Cooking Disk R chest in Flipside 3rd Floor | |
+| 545-548 | Revealing the block path between both sides of Flipside B2 | |
+| 549-563 | Revealing the block path to the Cooking Disk W chest in Flopside 3rd Floor | |
+| 564-568 | Revealing the block path between both sides of Flopside B2 | |
 | 569  | Unknown | |
 | 570  | Unknown | |
 | 571  | Unknown | |
-| 572  | Unknown | |
-| 573  | Unknown | |
-| 574  | Unknown | |
-| 575  | Unknown | |
-| 576  | Unknown | |
-| 577  | Unknown | |
-| 578  | Unknown | |
-| 579  | Unknown | |
-| 580  | Unknown | |
-| 581  | Unknown | |
-| 582  | Cooking Disk Y Chest | |
-| 583  | Cooking Disk B Chest | |
+| 572  | Using the Dining Specializer for the first time | |
+| 573  | Using Cooking Disk R in the Dining Specializer | |
+| 574  | Using Cooking Disk W in the Dining Specializer | |
+| 575  | Using Cooking Disk Y in the Dining Specializer | |
+| 576  | Using Cooking Disk B in the Dining Specializer | |
+| 577  | Using Cooking Disk G in the Dining Specializer | |
+| 578  | Using Cooking Disk PU in the Dining Specializer | |
+| 579  | Using Cooking Disk PI in the Dining Specializer (Unused, impossible without hacks) | |
+| 580  | Cooking Disk R chest | |
+| 581  | Cooking Disk W chest | |
+| 582  | Cooking Disk Y in Gertrude's house | |
+| 583  | Cooking Disk B chest | |
 | 584  | Unknown | |
 | 601  | Unknown | |
 | 602  | Unknown | |
