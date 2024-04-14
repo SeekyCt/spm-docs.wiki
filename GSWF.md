@@ -20,19 +20,23 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 12   | Talking to Saffron for the first time | |
 | 13   | Talking to Dyllis for the first time | |
 | 14   | Talking to Flamm for the first time | |
-| 15   | Talking to Flimm for the first time | |
+| 15   | Talking to Flimm in Flipside for the first time | |
 | 16   | Talking to Flimm when he restocks | |
 | 17   | Talking to Hoodin for the first time | |
 | 18   | Talking to Boodin for the first time | |
 | 19   | Talking to Boodin when he restocks | |
 | 20   | Talking to the InterNed for the first time | |
 | 21   | InterNed jukebox is active | |
-| 23   | Unknown | |
+| 23   | Talking to Flimm in either Pit for the first time | |
 | 24   | Entering an Itty Bits shop for the first time | |
-| 25-56 | Unknown - Garson related | evt_shop_johoya_init |
-| 58-89 | Unknown - Garson related | evt_shop_johoya_init |
-| 91-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
-| 124-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
+| 25-42 | Garson's paid stories | |
+| 43-56 | Unknown - Garson related | evt_shop_johoya_init |
+| 58-75 | Garson's free stories - all reset to 0 after all that have been unlocked have been set to 1 | |
+| 76-89 | Unknown - Garson related | evt_shop_johoya_init |
+| 91-106 | Carson's paid stories | |
+| 107-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
+| 124-139 | Carson's free stories - all reset to 0 after all that have been unlocked have been set to 1 | |
+| 140-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
 | 157-188 | Unknown - somewhere in evt_shop | (Forgotten) |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
 | 255  | Unknown - probably InterNed jukebox related | evt_shop_get_otoya_bgm |
@@ -70,7 +74,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 418-419  | Receiving the Random House Key from Merlee (both are set simultaneously) | |
 | 420  | Low HP tutorial text seen | |
 | 421  | Unknown | |
-| 422  | Unknown | |
+| 422  | Room name displayed on HUD | |
 | 423-430  | Track which Flipside Arcade high score updates have occurred based on sequence position when viewing high scores | |
 | 431  | Unknown | |
 | 433  | Tippi card, Flipside Pit Floor 10 | |
@@ -91,11 +95,11 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 448  | Watt card, Flopside Pit Floor 70 | |
 | 449  | Sushie card, Flopside Pit Floor 80 | |
 | 450  | Lakilester card, Flopside Pit Floor 90 | |
-| 451  | Unknown | |
-| 452  | Unknown | |
-| 453  | Flipside Pit Pipe Text | |
-| 454  | Flopside Pit Pipe Text | |
-| 455  | Unknown | |
+| 451  | Attempting to leave the Flipside Pit for the first time | |
+| 452  | Attempting to leave the Flopside Pit for the first time | |
+| 453  | Attempting to enter the Flipside Pit for the first time | |
+| 454  | Attempting to enter the Flopside Pit for the first time | |
+| 455  | Talking to Flamm when he restocks on maps | |
 | 501  | Flipside Pit barrier unlocked | |
 | 502  | Unknown | |
 | 503  | HP Plus Chest, Flipside B2 | |
@@ -152,7 +156,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 581  | Cooking Disk W chest | |
 | 582  | Cooking Disk Y in Gertrude's house | |
 | 583  | Cooking Disk B chest | |
-| 584  | Unknown | |
+| 584  | Cutscene of Merlon meeting Tiptron | |
 | 601  | Unknown | |
 | 602  | Unknown | |
 | 603  | Goomba card behind pipe, 1-1 | |
