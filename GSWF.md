@@ -158,8 +158,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 582  | Cooking Disk Y in Gertrude's house | |
 | 583  | Cooking Disk B chest | |
 | 584  | Cutscene of Merlon meeting Tiptron | |
-| 601  | Unknown | |
-| 602  | Unknown | |
+| 601  | Talking to Green for the first time _only_ before getting Watchitt's approval to pass, 1-2 (Sequence must be < 26) | |
+| 602  | Talking to Watchitt for the first time, 1-2 (Sequence must be < 26) | |
 | 603  | Goomba card behind pipe, 1-1 | |
 | 604  | Koopa Troopa card chest, 1-1 | |
 | 605  | Paratroopa card chest, 1-2 | |
