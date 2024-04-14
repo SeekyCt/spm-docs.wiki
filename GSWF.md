@@ -37,7 +37,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 107-122 | Unused Carson paid story slots | evt_shop_ura_johoya_init |
 | 124-139 | Carson's free stories - all reset to 0 after all that have been unlocked have been set to 1 | |
 | 140-155 | Unused Carson free story slots | evt_shop_ura_johoya_init |
-| 157-188 | Unknown - somewhere in evt_shop | (Forgotten) |
+| 157-188 | Items bought from Flipside Flimm | |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
 | 255  | Unknown - probably InterNed jukebox related | evt_shop_get_otoya_bgm |
 | 256-383 | Corresponds to every track that the InterNed can play - these flags prevent the same track from being chosen more than once per beveragarium visit | evt_shop_get_otoya_bgm |
@@ -264,7 +264,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1005 | Stone Tablet collected, 5-2 | |
 | 1006 | Fire Tablet collected, 5-2 | |
 | 1007 | Hitting the blue switch to reveal platforms to the Fire Tablet room, 5-2 | |
-| 1008 | Unknown | |
+| 1008 | Ladder Block leading to the stone pillars is hit, 5-2 | |
 | 1009-1012 | Brick Blocks covering a blue switch, 5-2 | |
 | 1013 | Stone Tablet spawn triggered | |
 | 1014 | Fleeping a rift to reveal a blue switch, 5-2 | |
