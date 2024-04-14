@@ -12,21 +12,21 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 4    | Unknown | |
 | 5    | Unknown | |
 | 6    | Merluvlee tutorial text seen | |
-| 7    | Unknown | |
-| 8    | Unknown | |
+| 7    | Talking to Garson for the first time | |
+| 8    | Talking to Carson for the first time | |
 | 9    | "First time here?" text from Howzit | |
 | 10   | Unknown | |
 | 11   | Unknown | |
 | 12   | Unknown | |
 | 13   | Talking to Dyllis for the first time | |
-| 14   | Flamm tutorial text seen | |
-| 15   | Unknown | |
-| 16   | Unknown | |
+| 14   | Talking to Flamm for the first time | |
+| 15   | Talking to Flimm for the first time | |
+| 16   | Talking to Flimm when he restocks | |
 | 17   | Talking to Hoodin for the first time | |
 | 18   | Talking to Boodin for the first time | |
 | 19   | Talking to Boodin when he restocks | |
-| 20   | Unknown | |
-| 21   | Unknown | |
+| 20   | Talking to the InterNed for the first time | |
+| 21   | InterNed jukebox is active | |
 | 23   | Unknown | |
 | 24   | Unknown | |
 | 25-56 | Unknown - Garson related | evt_shop_johoya_init |
@@ -35,8 +35,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 124-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
 | 157-188 | Unknown - somewhere in evt_shop | (Forgotten) |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
-| 255  | Unknown - jukebox related | evt_shop_get_otoya_bgm |
-| 256-383 | Unknown - jukebox related | evt_shop_get_otoya_bgm |
+| 255  | Unknown - probably InterNed jukebox related | evt_shop_get_otoya_bgm |
+| 256-383 | Corresponds to every track that the InterNed can play - these flags prevent the same track from being chosen more than once per beveragarium visit | evt_shop_get_otoya_bgm |
 | 384  | Whacka appears on screen | |
 | 385  | Responding "Far away, probably." to Norite, 5-1 | |
 | 386  | 3D tutorial text seen | |
@@ -54,7 +54,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 402  | Luvbi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 404  | Unknown | |
-| 405  | Unknown | |
+| 405  | Unknown - possibly InterNed jukebox related | |
 | 406  | Unknown | |
 | 407  | Shop Explanation | |
 | 408  | "First time here?" text from Notso | |
@@ -116,7 +116,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 517  | Piccolo chest opened | |
 | 518  | Flopside Pit barrier unlocked | |
 | 519  | Yellow Block broken in Flopside 2nd Floor | |
-| 520  | Unknown | |
+| 520  | The InterNed card chest | |
 | 521  | The InterChet card chest | |
 | 522  | Merluvlee card chest | |
 | 523  | Merlon card chest | |
@@ -139,8 +139,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 549-563 | Revealing the block path to the Cooking Disk W chest in Flopside 3rd Floor | |
 | 564-568 | Revealing the block path between both sides of Flopside B2 | |
 | 569  | Unknown | |
-| 570  | Unknown | |
-| 571  | Unknown | |
+| 570  | Talking to the InterChet for the first time | |
+| 571  | Showing the InterChet the Golden Card | |
 | 572  | Using the Dining Specializer for the first time | |
 | 573  | Using Cooking Disk R in the Dining Specializer | |
 | 574  | Using Cooking Disk W in the Dining Specializer | |
