@@ -8,14 +8,14 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | GSWF | Description | Evidence |
 |------|-------------|----------|
 | 2    | Save block tutorial text seen | |
-| 3    | Unused; always 0. Read by three scripts but is never written to. | |
+| 3    | Unused; never written to. Read by three scripts. | |
 | 4    | Talking to Tinga for the first time | |
 | 5    | Talking to Inga for the first time | |
 | 6    | Talking to Merluvlee for the first time | |
 | 7    | Talking to Garson for the first time | |
 | 8    | Talking to Carson for the first time | |
 | 9    | Talking to any Howzit for the first time | |
-| 10   | Unknown | |
+| 10   | Talking to Merlee in Flopside for the first time, specifically if the player's sequence < 126 (Impossible without glitches; Merlee will be invisible) | |
 | 11   | Talking to Merlee in Flopside for the first time | |
 | 12   | Talking to Saffron for the first time | |
 | 13   | Talking to Dyllis for the first time | |
@@ -71,12 +71,13 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 415  | Receiving the You-Know-What from Watchitt | |
 | 416  | Receiving the Training Machine from Bestovius | |
 | 417  | Receiving the Crystal Ball from Merluvlee | |
-| 418-419  | Receiving the Random House Key from Merlee (both are set simultaneously) | |
+| 418  | Receiving the Random House Key from Merlee | |
+| 419  | Getting one free charm from Merlee after receiving the Random House Key | |
 | 420  | Low HP tutorial text seen | |
-| 421  | Unknown | |
+| 421  | Unused; never read from. Triggers when the player is in a chapter transition cutscene. | |
 | 422  | Room name displayed on HUD | |
 | 423-430  | Track which Flipside Arcade high score updates have occurred based on sequence position when viewing high scores | |
-| 431  | Unknown | |
+| 431  | Entirely unused in code; not referenced or set | |
 | 433  | Tippi card, Flipside Pit Floor 10 | |
 | 434  | Thoreau card, Flipside Pit Floor 20 | |
 | 435  | Boomer card, Flipside Pit Floor 30 | |
@@ -111,7 +112,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 509  | Unknown | |
 | 510  | Unknown | |
 | 511  | Chapter 4 Heart Pillar spawned after ground pounding the posts in Flipside 2nd Floor | |
-| 512  | Unknown | |
+| 512  | Tippi tells you what a save block is | |
 | 513  | Flipside 1st Floor crack blown up | |
 | 514  | Flipside 1st Floor rift fleeped | |
 | 515  | Blue switch is hit to unlock Mirror Hall path | |
