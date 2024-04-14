@@ -30,13 +30,13 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 23   | Talking to Flimm in either Pit for the first time | |
 | 24   | Entering an Itty Bits shop for the first time | |
 | 25-42 | Garson's paid stories | |
-| 43-56 | Unknown - Garson related | evt_shop_johoya_init |
+| 43-56 | Unused Garson paid story slots | evt_shop_johoya_init |
 | 58-75 | Garson's free stories - all reset to 0 after all that have been unlocked have been set to 1 | |
-| 76-89 | Unknown - Garson related | evt_shop_johoya_init |
+| 76-89 | Unused Garson free story slots | evt_shop_johoya_init |
 | 91-106 | Carson's paid stories | |
-| 107-122 | Unknown - Carson related | evt_shop_ura_johoya_init |
+| 107-122 | Unused Carson paid story slots | evt_shop_ura_johoya_init |
 | 124-139 | Carson's free stories - all reset to 0 after all that have been unlocked have been set to 1 | |
-| 140-155 | Unknown - Carson related | evt_shop_ura_johoya_init |
+| 140-155 | Unused Carson free story slots | evt_shop_ura_johoya_init |
 | 157-188 | Unknown - somewhere in evt_shop | (Forgotten) |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
 | 255  | Unknown - probably InterNed jukebox related | evt_shop_get_otoya_bgm |
