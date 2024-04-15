@@ -18,9 +18,9 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 151 | Tracks if you've interacted with Red in 3D in 1-2 | |
 | 153-182 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 201 | Unknown, unused by scripts | |
-| 202 | Unknown | |
-| 203 | Unknown | |
-| 204 | Unknown | |
+| 202 | Unknown, unused by scripts | |
+| 203 | Unknown, unused by scripts | |
+| 204 | Unknown, unused by scripts | |
 | 205-208 | Tracks rubee count in 2-3 | |
 | 209 | Unknown | |
 | 210 | Unknown | |
