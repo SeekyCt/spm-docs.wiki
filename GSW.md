@@ -11,7 +11,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1   | Pit of 100 Trials Floor, 0-99 Flipside and 100-199 Flopside | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 2   | Tracks the amount of maps Flamm has in stock | |
 | 21  | Controls save block dialogue | |
-| 22  | Unknown | |
+| 22  | Tracks the amount of times you've hit the Whacka | |
 | 23  | Character selected (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 24  | Number of times entering Shadoo's room | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
