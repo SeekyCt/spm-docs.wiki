@@ -9,7 +9,8 @@ This is a list of internal names for things in the game.
 | Dearu    | Merlon / Nolrem (sometimes Ura Dearu) |
 | Dimen / Dmen | Dimentio |
 | Dodontas / Dodontus / Dodon / Ddtas | O'Chunks |
-| Dossun   | Thwomp
+| Dossun   | Thwomp |
+| Hatena   | Question mark |
 | in_      | "Item Name" |
 | Jigen    | Bleck - "Darkness" in Japanese(?) |
 | Johoya   | Bartender, Carson/Garson |
