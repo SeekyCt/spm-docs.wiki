@@ -388,7 +388,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1310 | Courage Shell chest, 8-2 | |
 | 1311 | Life Shroom chest, 8-2 | |
 | 1312 | Ice Storm chest, 8-3 | |
-| 1313 | Unknown | |
+| 1313 | Thunder Rage chest, 8-3 | |
 | 1315 | Unknown | |
 | 1316 | Hogarithm room puzzle solved, 8-3 | |
 | 1317 | Skellobit room puzzle solved, 8-3 | |
