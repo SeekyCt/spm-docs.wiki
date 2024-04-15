@@ -5,6 +5,8 @@ GSWF are global flags which persist between game reloads. They can be accessed d
 ## Descriptions 
 Values thought to be unreferenced by the game aren't listed here - please let me know if you think any are missing. Values used as arrays can be grouped as `x-y` (inclusive) in the first column. Anyone is free to document values they discover, preferrably with some evidence (description of an observation, or a link to code).
 
+### Flipside/Flopside/Pit + Miscellaneous
+
 | GSWF | Description | Evidence |
 |------|-------------|----------|
 | 2    | Save block tutorial text seen | |
@@ -158,6 +160,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 582  | Cooking Disk Y in Gertrude's house | |
 | 583  | Cooking Disk B chest | |
 | 584  | Cutscene of Merlon meeting Tiptron | |
+
+### Chapter 1
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 601  | Talking to Green for the first time _only_ before getting Watchitt's approval to pass, 1-2 (Sequence must be < 26) | |
 | 602  | Talking to Watchitt for the first time, 1-2 (Sequence must be < 26) | |
 | 603  | Goomba card behind pipe, 1-1 | |
@@ -178,6 +184,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 618  | Red & Green card in Green's house, 1-2 | |
 | 619  | Ladder block next to floating door is hit, 1-2 | |
 | 620  | Ladder block leading to clouds is hit, 1-2 | |
+
+### Chapter 2
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 701  | Ladder block to right of mansion hit, 2-2 | |
 | 702  | Entering the vault code, 2-3 | |
 | 703  | Looting the vault, 2-3 | |
@@ -214,6 +224,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 735  | Obtaining the key, 2-1 | |
 | 737  | Blowing up crack to reveal hole in the wall, 2-1 | |
 | 738  | Watchitt card chest, 2-1 | |
+
+### Chapter 3
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 801  | Talking to Barry for the first time, 3-1 | |
 | 802  | Cat guardian's left key slot is unlocked, 3-4 | |
 | 803  | Cat guardian's right key slot is unlocked, 3-4 | |
@@ -243,6 +257,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 831  | Ladder Block leading to high-up door is hit, 3-1 | |
 | 832  | Thunder Rage chest in Blomeba room, 3-1 | |
 | 833  | Defeating the Blomeba to spawn a pipe, 3-1 | |
+
+### Chapter 4
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 901  | Entering Twinkle Mart for the first time | |
 | 902  | Squeezing Squirps into the left or right hole in sp3_02 (0 = left, 1 = right, only has an effect if sequence = 155 or 156) | |
 | 903  | Squirps dialogue on returning to Chapter 4 after beating it, any level but 4-4 | |
@@ -257,6 +275,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 912  | Catch Card SP hidden within brick blocks, 4-3 | |
 | 916  | All enemies defeated in sp4_09, chest revealed, 4-4 (Only possible by hacking the player into sp4_09, triggers immediately since no enemies exist) | |
 | 917  | Squirps dialogue on returning to Chapter 4 in endgame, GSWF 903 dialogue takes priority, any level but 4-4 | |
+
+### Chapter 5
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 1001 | Talking to Jasperoid for the first time before solving the first block puzzle, 5-1 | |
 | 1002 | Saying no to Jasperoid after saying "please" 5 times, 5-1 | |
 | 1003 | After Jasperoid tells you the second block puzzle code for the first time, 5-1 | |
@@ -303,12 +325,20 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1050 | Shroom Shake chest in gn3_05 | |
 | 1051-1052 | Brick Blocks in the Monzo room, 5-3 | |
 | 1053 | Ultra Shroom Shake, 5-2 | |
+
+### Chapter 6
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 1101 | Walking on Jade Blooper's stage for the first time in postgame | |
 | 1102 | Obtaining the cards from King Sammer | |
 | 1103 | Entering 6-3 in postgame | |
 | 1104 | Entering 6-4 in postgame | |
 | 1105 | Entering 6-2 in postgame | |
 | 1106 | Entering the Chapter 6 door in postgame | |
+
+### Chapter 7
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 1205 | Ladder Block in water switch room, 7-1 | |
 | 1206 | Luvbi runs to locked door after Dorguy the 1st | |
 | 1207 | Luvbi runs to Dorguy the 2nd | |
@@ -374,6 +404,10 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1291 | Entering the room full of coins for the first time, 7-2 | |
 | 1301 | Trying to go through the far-left door in ls1_03 during the Peach intermission | |
 | 1302 | Trying to go back through the far-right door in ls1_03 during the Peach intermission | |
+
+### Chapter 8
+| GSWF | Description | Evidence |
+|------|-------------|----------|
 | 1303 | Long Last Shake chest, 8-1 | |
 | 1304 | Ultra Shroom Shake chest, 8-2 | |
 | 1305 | Shooting Star chest, 8-4 | |
