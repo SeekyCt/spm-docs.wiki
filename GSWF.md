@@ -230,7 +230,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 817  | Yellow post in inner tree ground-pounded to spawn ladder, 3-3 | |
 | 818  | Barry obtained, 3-1 | |
 | 819  | Yellow post in lower tree ground-pounded to spawn platform, 3-3 | |
-| 820  | Unknown | |
+| 820  | Piranha Plant card chest, 3-1 | |
 | 821  | Catch Card SP in background, 3-1 | |
 | 822  | Catch Card SP hiding behind pipe, 3-1 (ta1_06)| |
 | 823  | Gold Bar chest, 3-2 | |
@@ -238,7 +238,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 826  | Magikoopa card chest, 3-1 (ta1_07) | |
 | 827  | Defeating Chain Chomps to reveal chest, 3-3 (ta3_07) | |
 | 828  | Peach (2) card chest | |
-| 829  | Unknown | |
+| 829  | Dimentio says "Can you pierce this... illusion?", 3-3 (Also triggers when Dimentio duplicates himself in 8-3, but nothing happens) | |
 | 830  | Prison puzzle solved, 3-4 | |
 | 831  | Ladder Block leading to high-up door is hit, 3-1 | |
 | 832  | Thunder Rage chest in Blomeba room, 3-1 | |
