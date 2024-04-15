@@ -21,10 +21,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 202 | Unknown | |
 | 203 | Unknown | |
 | 204 | Unknown | |
-| 205 | Unknown | |
-| 206 | Unknown | |
-| 207 | Unknown | |
-| 208 | Unknown | |
+| 205-208 | Tracks rubee count in 2-3 | |
 | 209 | Unknown | |
 | 210 | Unknown | |
 | 211 | Unknown | |
