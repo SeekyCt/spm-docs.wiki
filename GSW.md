@@ -10,9 +10,9 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 0   | Story sequence position | [Documentation](https://docs.google.com/document/d/1gxALlevkiz-i18lJG700VJF4_NzesA30X1hj0atk1vg/) |
 | 1   | Pit of 100 Trials Floor, 0-99 Flipside and 100-199 Flopside | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 2   | Tracks the amount of maps Flamm has in stock | |
-| 21  | Unknown | |
+| 21  | Controls save block dialogue | |
 | 22  | Unknown | |
-| 23  | Character seleceted (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 23  | Character selected (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 24  | Number of times entering Shadoo's room | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
 | 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
 | 151 | Unknown | |
