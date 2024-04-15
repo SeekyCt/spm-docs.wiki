@@ -58,7 +58,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 402  | Luvbi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 404  | Floro Sprout active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
-| 405  | Effectively useless; InterNed-related, but only ever set as 0 and read as 0. | |
+| 405  | Unknown, InterNed-related | |
 | 406  | Talking to Saffron (Only after seeing Peach unconscious in Flipside; sequence = 61) | |
 | 407  | Hearing the item shop explanation for the first time | |
 | 408  | Talking to Notso for the first time | |
@@ -74,7 +74,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 418  | Receiving the Random House Key from Merlee | |
 | 419  | Getting one free charm from Merlee after receiving the Random House Key | |
 | 420  | Low HP tutorial text seen | |
-| 421  | Unused; never read from. Triggers when the player is in a chapter transition cutscene. | |
+| 421  | Chapter intro currently playing, disables Squirps' SOS | |
 | 422  | Room name displayed on HUD | |
 | 423-430  | Track which Flipside Arcade high score updates have occurred based on sequence position when viewing high scores | |
 | 431  | Entirely unused in code; not referenced or set | |
