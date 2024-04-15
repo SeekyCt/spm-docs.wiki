@@ -77,7 +77,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 421  | Chapter intro currently playing, disables Squirps' SOS | |
 | 422  | Room name displayed on HUD | |
 | 423-430  | Track which Flipside Arcade high score updates have occurred based on sequence position when viewing high scores | |
-| 431  | Entirely unused in code; not referenced or set | |
+| 431  | Return pipe tutorial text shown | |
 | 433  | Tippi card, Flipside Pit Floor 10 | |
 | 434  | Thoreau card, Flipside Pit Floor 20 | |
 | 435  | Boomer card, Flipside Pit Floor 30 | |
