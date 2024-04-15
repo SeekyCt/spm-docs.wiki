@@ -102,15 +102,15 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 454  | Attempting to enter the Flopside Pit for the first time | |
 | 455  | Talking to Flamm when he restocks on maps | |
 | 501  | Flipside Pit barrier unlocked | |
-| 502  | Unknown | |
+| 502  | Hitting the blue switch in Flipside B2 to reveal HP Plus chest | |
 | 503  | HP Plus Chest, Flipside B2 | |
-| 504  | Flopside B2 Yellow Block | |
-| 505  | Blue Switch produced from Yellow Block, Flopside B2 | |
-| 506  | Power Plus Chest, Flopside B2 | |
+| 504  | Hitting the yellow block in Flopside B2 | |
+| 505  | Hitting the blue switch to reveal the Power Plus chest | |
+| 506  | Power Plus chest, Flopside B2 | |
 | 507  | Yellow Block broken in Flopside B1 Outskirts | |
 | 508  | Mirror Hall barrier broken | |
-| 509  | Unknown | |
-| 510  | Unknown | |
+| 509  | Yellow Block broken in Flopside 1st Floor Outskirts to reveal red switch | |
+| 510  | Stepping on red switch to reveal Heart Pillar | |
 | 511  | Chapter 4 Heart Pillar spawned after ground pounding the posts in Flipside 2nd Floor | |
 | 512  | Tippi tells you what a save block is | |
 | 513  | Flipside 1st Floor crack blown up | |
