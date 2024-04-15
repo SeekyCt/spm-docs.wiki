@@ -272,7 +272,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1016 | Revealing the Fire Tablet | |
 | 1017 | After cutscene with Cragley and _either_ Hornfels or Monzo | |
 | 1018 | Blowing up a rock to reveal a door in an unused 5-3 map (gn3_02) | |
-| 1019 | Unknown | |
+| 1019 | Blowing up a crack in the floor to reveal a pipe, 5-3 (gn3_03) | |
 | 1020 | Talking to Hornfels during 5-3 | |
 | 1021 | Ladder Block is hit in the Hornfels room, 5-3 | |
 | 1022 | Talking to Monzo during 5-3 | |
@@ -293,7 +293,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1040 | POW Block, 5-4 | |
 | 1041 | Floro Cragnien card, 5-4 | |
 | 1042 | Stone Buzzy card chest, 5-2 | |
-| 1043 | Unknown | |
+| 1043 | After agreeing to help the Cragnons and leaving Marbald's house, 5-1 | |
 | 1044 | Killing the 5-1 Shlorps | |
 | 1045 | Bowser (2) chest, 5-1 | |
 | 1046 | Ladder block is hit, 5-3 | |
