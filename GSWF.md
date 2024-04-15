@@ -329,7 +329,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1218 | Talking to the D-Man that Hagitha wants a show recording from | |
 | 1219 | Talking to Hagitha afterward | |
 | 1220 | Finish listening to Hagnes' story | |
-| 1221 | Unknown | |
+| 1221 | Talking to Cyrrus for the first time | |
 | 1222 | 7-4 elevator position (0 is grounded, 1 is midair) | |
 | 1223 | Talking to Novbi (elevator operator) for the first time | |
 | 1224 | Freeing Monbi from ice | |
