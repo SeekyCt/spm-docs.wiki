@@ -9,7 +9,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 |-----|------------|----------|
 | 0   | Story sequence position | [Documentation](https://docs.google.com/document/d/1gxALlevkiz-i18lJG700VJF4_NzesA30X1hj0atk1vg/) |
 | 1   | Pit of 100 Trials Floor, 0-99 Flipside and 100-199 Flopside | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
-| 2   | Unknown | |
+| 2   | Tracks the amount of maps Flamm has in stock | |
 | 21  | Unknown | |
 | 22  | Unknown | |
 | 23  | Character seleceted (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
