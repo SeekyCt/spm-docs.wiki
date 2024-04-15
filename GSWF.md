@@ -245,7 +245,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 833  | Defeating the Blomeba to spawn a pipe, 3-1 | |
 | 901  | Entering Twinkle Mart for the first time | |
 | 902  | Squeezing Squirps into the left or right hole in sp3_02 (0 = left, 1 = right, only has an effect if sequence = 155 or 156) | |
-| 903  | After entering Chapter 4 (any level but 4-4) for the first time anytime after beating it (Takes priority over GSWF 917) | |
+| 903  | Squirps dialogue on returning to Chapter 4 after beating it, any level but 4-4 | |
 | 904  | Hitting the blue switch to reveal brown block platforms, 4-2 | |
 | 905  | Piccolo card chest, 4-4 (Only possible by hacking the player into sp4_09) | |
 | 906  | Foton card behind rock, 4-1 | |
@@ -256,7 +256,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 911  | Ghost Shroom hidden behind brick blocks, 4-3 | |
 | 912  | Catch Card SP hidden within brick blocks, 4-3 | |
 | 916  | Entering sp4_09 for the first time, 4-4 (Only possible by hacking the player into sp4_09, effect unknown) | |
-| 917  | After entering Chapter 4 (any level but 4-4) in endgame (Only if GSWF 903 = 1 and sequence > 419) | |
+| 917  | Squirps dialogue on returning to Chapter 4 in endgame, GSWF 903 dialogue takes priority, any level but 4-4 | |
 | 1001 | Talking to Jasperoid for the first time before solving the first block puzzle, 5-1 | |
 | 1002 | Saying no to Jasperoid after saying "please" 5 times, 5-1 | |
 | 1003 | After Jasperoid tells you the second block puzzle code for the first time, 5-1 | |
