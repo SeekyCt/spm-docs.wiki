@@ -276,10 +276,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1020 | Talking to Hornfels during 5-3 | |
 | 1021 | Ladder Block is hit in the Hornfels room, 5-3 | |
 | 1022 | Talking to Monzo during 5-3 | |
-| 1023 | Unknown | |
-| 1024 | Unknown | |
-| 1025 | Unknown | |
-| 1026 | Unknown | |
+| 1023-1026 | Brick Blocks in the Monzo room, 5-3 | |
 | 1027 | Hammering the yellow block to the far left of the Mega Star room, 5-3 | |
 | 1028 | Hammering the yellow block blocking the door to the end of the level, 5-3 | |
 | 1029 | Hammering the yellow block to the far right of the Mega Star room, 5-3 | |
@@ -304,8 +301,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1048 | Hammering the yellow block obstructing door to the rightmost minecart room, 5-3 | |
 | 1049 | Hammering the yellow block in gn3_05 | |
 | 1050 | Shroom Shake chest in gn3_05 | |
-| 1051 | Unknown | |
-| 1052 | Unknown | |
+| 1051-1052 | Brick Blocks in the Monzo room, 5-3 | |
 | 1053 | Ultra Shroom Shake, 5-2 | |
 | 1101 | Walking on Jade Blooper's stage for the first time in postgame | |
 | 1102 | Obtaining the cards from King Sammer | |
