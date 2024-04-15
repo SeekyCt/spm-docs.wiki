@@ -39,7 +39,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 140-155 | Unused Carson free story slots | evt_shop_ura_johoya_init |
 | 157-188 | Items bought from Flipside Flimm | |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
-| 255  | Tracks whether all tracks have been played on the interned yet or not | evt_shop_get_otoya_bgm |
+| 255  | Tracks whether all tracks have been played on the InterNed yet or not | evt_shop_get_otoya_bgm |
 | 256-383 | Corresponds to every track that the InterNed can play - these flags prevent the same track from being chosen more than once per beveragarium visit | evt_shop_get_otoya_bgm |
 | 384  | Whacka appears on screen | |
 | 385  | Responding "Far away, probably." to Norite, 5-1 | |
@@ -57,8 +57,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 401  | Squirps active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 402  | Luvbi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
-| 404  | Unknown | |
-| 405  | Unknown - possibly InterNed jukebox related | |
+| 404  | Most likely an unused follower slot ala 401-403 | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
+| 405  | Effectively useless; InterNed-related, but only ever set as 0 and read as 0. | |
 | 406  | Talking to Saffron (Only after seeing Peach unconscious in Flipside; sequence = 61) | |
 | 407  | Hearing the item shop explanation for the first time | |
 | 408  | Talking to Notso for the first time | |
