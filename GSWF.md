@@ -39,7 +39,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 140-155 | Unused Carson free story slots | evt_shop_ura_johoya_init |
 | 157-188 | Items bought from Flipside Flimm | |
 | 190-237 | Treasure map treasures found | evt_treasuremap_collect |
-| 255  | Unknown - InterNed jukebox related | evt_shop_get_otoya_bgm |
+| 255  | Tracks whether all tracks have been played on the interned yet or not | evt_shop_get_otoya_bgm |
 | 256-383 | Corresponds to every track that the InterNed can play - these flags prevent the same track from being chosen more than once per beveragarium visit | evt_shop_get_otoya_bgm |
 | 384  | Whacka appears on screen | |
 | 385  | Responding "Far away, probably." to Norite, 5-1 | |
