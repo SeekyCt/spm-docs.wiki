@@ -402,12 +402,12 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1289 | Long Last Shake chest, 7-3 | |
 | 1290 | Life Shroom chest, 7-3 | |
 | 1291 | Entering the room full of coins for the first time, 7-2 | |
-| 1301 | Trying to go through the far-left door in ls1_03 during the Peach intermission | |
-| 1302 | Trying to go back through the far-right door in ls1_03 during the Peach intermission | |
 
 ### Chapter 8
 | GSWF | Description | Evidence |
 |------|-------------|----------|
+| 1301 | Trying to go through the far-left door in ls1_03 during the Pre-Chapter 2 Peach intermission | |
+| 1302 | Trying to go back through the far-right door in ls1_03 during the Pre-Chapter 2 Peach intermission | |
 | 1303 | Long Last Shake chest, 8-1 | |
 | 1304 | Ultra Shroom Shake chest, 8-2 | |
 | 1305 | Shooting Star chest, 8-4 | |
