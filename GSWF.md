@@ -374,7 +374,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1287 | Gigabyte killed to reveal chest, 7-4 | |
 | 1288 | Cooking Disk (PU) chest | |
 | 1289 | Long Last Shake chest, 7-3 | |
-| 1290 | Unknown | |
+| 1290 | Life Shroom chest, 7-3 | |
 | 1291 | Entering the room full of coins for the first time, 7-2 | |
 | 1301 | Trying to go through the far-left door in ls1_03 during the Peach intermission | |
 | 1302 | Trying to go back through the far-right door in ls1_03 during the Peach intermission | |
