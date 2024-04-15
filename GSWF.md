@@ -255,7 +255,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 910  | Shooting Star hidden behind brick blocks, 4-3 | |
 | 911  | Ghost Shroom hidden behind brick blocks, 4-3 | |
 | 912  | Catch Card SP hidden within brick blocks, 4-3 | |
-| 916  | Entering sp4_09 for the first time, 4-4 (Only possible by hacking the player into sp4_09, effect unknown) | |
+| 916  | All enemies defeated in sp4_09, chest revealed, 4-4 (Only possible by hacking the player into sp4_09, triggers immediately since no enemies exist) | |
 | 917  | Squirps dialogue on returning to Chapter 4 in endgame, GSWF 903 dialogue takes priority, any level but 4-4 | |
 | 1001 | Talking to Jasperoid for the first time before solving the first block puzzle, 5-1 | |
 | 1002 | Saying no to Jasperoid after saying "please" 5 times, 5-1 | |
