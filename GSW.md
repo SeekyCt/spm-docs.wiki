@@ -22,15 +22,15 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 203 | Unknown, unused by scripts | |
 | 204 | Unknown, unused by scripts | |
 | 205-208 | Tracks rubee count in 2-3 | |
-| 209 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
-| 210 | Unknown, unused by scripts | |
-| 211 | Unknown, unused by scripts | |
-| 212 | Unknown, unused by scripts | |
-| 213 | Unknown, unused by scripts | |
-| 214 | Unknown, unused by scripts | |
-| 215 | Unknown, unused by scripts | |
-| 216 | Unknown, unused by scripts | |
-| 217 | Unknown, unused by scripts | |
+| 209 | Set to 0 when Mimi's spider form appears in 2-4 after entering a room, set to 1 when you leave a room and set to 5 when Mimi is defeated at the end of the chapter | |
+| 210 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 211 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 212 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 213 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 214 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 215 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 216 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
+| 217 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
 | 218-247 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 251 | Tracks the amount of times you've looked at Tippi through the 3-4 keyhole | |
 | 252 | Tracks the amount of times you've looked at Francis through the 3-4 keyhole | |
