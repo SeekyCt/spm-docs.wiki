@@ -59,7 +59,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 403  | Tippi active (on save file load) | [nandmgr.c](https://github.com/SeekyCt/spm-decomp/blob/master/src/nandmgr.c) |
 | 404  | Unknown | |
 | 405  | Unknown - possibly InterNed jukebox related | |
-| 406  | Unknown | |
+| 406  | Talking to Saffron (Only after seeing Peach unconscious in Flipside; sequence = 61) | |
 | 407  | Hearing the item shop explanation for the first time | |
 | 408  | Talking to Notso for the first time | |
 | 409  | Wracktail defeated, copy 2 | [dan.c](https://github.com/SeekyCt/spm-decomp/blob/master/rel/dan.c) |
