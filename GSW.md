@@ -23,14 +23,14 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 204 | Unknown, unused by scripts | |
 | 205-208 | Tracks rubee count in 2-3 | |
 | 209 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
-| 210 | Unknown | |
-| 211 | Unknown | |
-| 212 | Unknown | |
-| 213 | Unknown | |
-| 214 | Unknown | |
-| 215 | Unknown | |
-| 216 | Unknown | |
-| 217 | Unknown | |
+| 210 | Unknown, unused by scripts | |
+| 211 | Unknown, unused by scripts | |
+| 212 | Unknown, unused by scripts | |
+| 213 | Unknown, unused by scripts | |
+| 214 | Unknown, unused by scripts | |
+| 215 | Unknown, unused by scripts | |
+| 216 | Unknown, unused by scripts | |
+| 217 | Unknown, unused by scripts | |
 | 218-247 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 251 | Unknown | |
 | 252 | Unknown | |
