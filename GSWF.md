@@ -8,7 +8,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | GSWF | Description | Evidence |
 |------|-------------|----------|
 | 2    | Save block tutorial text seen | |
-| 3    | Unused; never written to. Read by three scripts. | |
+| 3    | Never set, skips early Tippi dialogue? | |
 | 4    | Talking to Tinga for the first time | |
 | 5    | Talking to Inga for the first time | |
 | 6    | Talking to Merluvlee for the first time | |
