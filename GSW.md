@@ -36,9 +36,9 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 252 | Tracks the amount of times you've looked at Francis through the 3-4 keyhole | |
 | 253-282 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 301-330 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 351 | Unknown | |
-| 352 | Unknown | |
-| 353 | Unknown | |
+| 351 | Tracks the tablet placed in the far left stone in 5-2 | |
+| 352 | Tracks the tablet placed in the middle stone in 5-2 | |
+| 353 | Tracks the tablet placed in the far right stone in 5-2 | |
 | 354 | Unknown | |
 | 358-387 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 401-430 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
