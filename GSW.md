@@ -47,7 +47,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 401-430 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 451-480 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 501 | Number of times talked to fake Merlon in 8-2 | |
-| 502 | Unknown | |
-| 503 | Unknown | |
-| 504 | Unknown | |
+| 502 | Stores the answer to fake Merlee's first question in 8-2 | |
+| 503 | Stores the answer to fake Merlee's second question in 8-2 | |
+| 504 | Stores the answer to fake Merlee's third question in 8-2 (choosing cooking mistake will also set several GSWFs) | |
 | 505-534 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
