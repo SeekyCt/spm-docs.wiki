@@ -355,7 +355,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1244-1267 | Brick Blocks in the water switch room, 7-1 | |
 | 1268 | Super Shroom Shake on pipe, 7-1 | |
 | 1269 | Long Last Shake behind rock, 7-1 | |
-| 1270 | Unknown | |
+| 1270 | Shroom Shake chest, 7-3 | |
 | 1271 | Unknown | |
 | 1272 | Ruff Puff card chest, 7-3 | |
 | 1273 | Thunder Rage chest, 7-3 | |
