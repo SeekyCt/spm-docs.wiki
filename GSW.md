@@ -17,7 +17,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
 | 151 | Unknown | |
 | 153-182 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 201 | Unknown | |
+| 201 | Unknown, unused by scripts | |
 | 202 | Unknown | |
 | 203 | Unknown | |
 | 204 | Unknown | |
