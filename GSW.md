@@ -22,7 +22,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 203 | Unknown, unused by scripts | |
 | 204 | Unknown, unused by scripts | |
 | 205-208 | Tracks rubee count in 2-3 | |
-| 209 | Unknown | |
+| 209 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
 | 210 | Unknown | |
 | 211 | Unknown | |
 | 212 | Unknown | |
