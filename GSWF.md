@@ -389,7 +389,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 1311 | Life Shroom chest, 8-2 | |
 | 1312 | Ice Storm chest, 8-3 | |
 | 1313 | Thunder Rage chest, 8-3 | |
-| 1315 | Unknown | |
+| 1315 | 1315 - Unused; probably meant to be set when hitting the blue switch in ls3_08. Setting it to 1 manually prevents the blue switch from spawning again. | |
 | 1316 | Hogarithm room puzzle solved, 8-3 | |
 | 1317 | Skellobit room puzzle solved, 8-3 | |
 | 1318-1327 | 10 individual Cooking Mistakes, only accessible by selecting that option when fake Merlee asks her third question in 8-2 | |
