@@ -17,10 +17,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 25-54 | Card ids available in Flopside shop, 2 bytes per card | evt_shop_init_flopside_cards |
 | 151 | Tracks if you've interacted with Red in 3D in 1-2 | |
 | 153-182 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 201 | Unknown, unused by scripts | |
-| 202 | Unknown, unused by scripts | |
-| 203 | Unknown, unused by scripts | |
-| 204 | Unknown, unused by scripts | |
+| 201-204 | Tracks debt amount in 2-3 | |
 | 205-208 | Tracks rubee count in 2-3 | |
 | 209 | Set to 0 when Mimi's spider form appears in 2-4 after entering a room, set to 1 when you leave a room and set to 5 when Mimi is defeated at the end of the chapter | |
 | 210 | Part of a timer controlling when Mimi's spider form appears in 2-4 after entering a room | |
