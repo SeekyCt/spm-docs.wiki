@@ -202,7 +202,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 722  | Agreeing to pay Stock 10,000 Rubees for information, 2-3 | |
 | 723  | Talking to the Ackpow in the VIP generator room for the first time, 2-3 | |
 | 724  | Talking to the Ackpow in the Mushroom block room for the first time, 2-3 | |
-| 725  | Receive Rubees from the Ackpow in the VIP generator room, 2-3 (never resets, has no obvious effect) | |
+| 725  | Receiving Rubees from the Ackpow in the VIP generator room, changes the mushroom sale text, 2-3  | |
 | 726  | Shroom Shake in a hidden passageway, 2-4 | |
 | 727  | Shlurp killed to permanently activate stationary mushroom trap exit, 2-2 | |
 | 729  | Stop Watch chest, 2-2 | |
