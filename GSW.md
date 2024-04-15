@@ -32,8 +32,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 216 | Unknown, unused by scripts | |
 | 217 | Unknown, unused by scripts | |
 | 218-247 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
-| 251 | Unknown | |
-| 252 | Unknown | |
+| 251 | Tracks the amount of times you've looked at Tippi through the 3-4 keyhole | |
+| 252 | Tracks the amount of times you've looked at Francis through the 3-4 keyhole | |
 | 253-282 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 301-330 | Coin tracking | [swdrv.c](https://github.com/SeekyCt/spm-decomp/blob/1fd97958bfd4dd7f49bc152200f6f0e8d89b06e0/src/swdrv.c#L10) |
 | 351 | Unknown | |
