@@ -17,8 +17,8 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 7    | Talking to Garson for the first time | |
 | 8    | Talking to Carson for the first time | |
 | 9    | Talking to any Howzit for the first time | |
-| 10   | Talking to Merlee in Flopside for the first time, specifically if the player's sequence < 126 (Impossible without glitches; Merlee will be invisible) | |
-| 11   | Talking to Merlee in Flopside for the first time | |
+| 10   | Talking to Merlee in 2-2 (or Flopside with glitches) if the player's sequence < 126 | |
+| 11   | Talking to Merlee in Flopside for the first time if sequence >= 126 | |
 | 12   | Talking to Saffron for the first time | |
 | 13   | Talking to Dyllis for the first time | |
 | 14   | Talking to Flamm for the first time | |
