@@ -14,6 +14,6 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 4  | Unknown | |
 | 5  | Unknown | |
 | 6  | Unknown | |
-| 7  | Unknown | |
+| 7  | Responsible for the state of the black Mirror Hall block and the Dark Luigi card chest in the Flopside Pit | |
 | 10 | Unknown | |
 | 11 | Unknown | |
