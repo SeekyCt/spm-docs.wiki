@@ -13,7 +13,7 @@ Values thought to be unreferenced by the game aren't listed here - please let me
 | 3  | Unknown | |
 | 4  | Unknown | |
 | 5  | Unknown | |
-| 6  | Unknown | |
+| 6  | Responsible for the state of the purple Mirror Hall block and the Luigi card chest in the Flopside Pit | |
 | 7  | Responsible for the state of the black Mirror Hall block and the Dark Luigi card chest in the Flopside Pit | |
 | 10 | Unknown | |
 | 11 | Unknown | |
