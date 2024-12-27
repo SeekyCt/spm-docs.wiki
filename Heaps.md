@@ -16,5 +16,67 @@ The game's memory is split into 9 main heaps, or 10 in Korean:
 | 8  | Font   | (Korean only)
 | 9  | Unused | (Korean only)
 
-The sizes and locations of these vary by version
+The splitting is done by `memInit`, with sizes determined by `size_table`.
+
+## Size table
+
+The size table is an array of the following struct
+
+| Offset | Size | Description
+|--------|------|------
+| 0x0    | 4    | Size type (1 = kilobytes, 0 = percentage of remaining memory after others allocated)
+| 0x4    | 4    | Size
+
+### Values in US and JP
+
+All US and JP revisions place heaps 0-4 in MEM1 and 5-8 in MEM2, with the following sizes:
+
+| Id | Size
+|----|------
+|  0 | 9216 KB
+|  1 | 6144 KB
+|  2 | 256 KB
+|  3 | 256 KB
+|  4 | 100% of remaining MEM1 space
+|----|------
+|  5 | 128 KB
+|  6 | 17408 KB
+|  7 | 100% of remaining MEM1 space
+|  8 | 1 KB
+
+### Values in EU
+
+The EU revisions place heaps 0-3 in MEM1 and 4-8 in MEM2, with the following sizes:
+
+| Id | Size
+|----|------
+|  0 | 9216 KB
+|  1 | 6144 KB
+|  2 | 100% remaining MEM1
+|----|------
+|  3 | 256 KB
+|  4 | 256 KB
+|  5 | 128 KB
+|  6 | 17408 KB
+|  7 | 100% remaining MEM2
+|  8 | 1 KB
+
+### Values in KR
+
+The Korean version of the game places heaps 0-3 in MEM1 and 4-9 in MEM2, with the following sizes:
+
+
+| Id | Size
+|----|------
+|  0 | 9216KB
+|  1 | 6144KB
+|  2 | 100% remaining MEM2
+|----|-------
+|  3 | 256KB
+|  4 | 256KB
+|  5 | 128KB
+|  6 | 17408KB
+|  7 | 100% remaining MEM2
+|  8 | 1312KB
+|  9 | 1KB
 
