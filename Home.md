@@ -12,3 +12,4 @@ Welcome to the spm-docs wiki!
 ## Misc
 
 - [[Codenames]]
+- [[Heaps]]
