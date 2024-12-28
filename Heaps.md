@@ -70,7 +70,7 @@ The Korean version of the game places heaps 0-3 in MEM1 and 4-9 in MEM2, with th
 |----|------
 |  0 | 9216KB
 |  1 | 6144KB
-|  2 | 100% remaining MEM2
+|  2 | 100% remaining MEM1
 |----|-------
 |  3 | 256KB
 |  4 | 256KB
